@@ -1,0 +1,12 @@
+{
+  "versionName": "1.6.33",
+  "versionCode": 58,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.33.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.33.apk",
+  "md5": "701057d9089053cdb5fae3de2814c7e6",
+  "size": 26557157,
+  "force": false,
+  "changelog": "1. 订单列表卡直接显示可操作按钮；2. 按钮状态服务端实时判定；3. 修复昵称保存；4. 排序条补白底；5. 详情新增索要实拍；6. 底部导航改通栏",
+  "notes": "1. 订单列表卡直接显示可操作按钮\n2. 按钮状态由服务端实时判定\n3. 修复昵称保存\n4. 排序条补白底\n5. 详情新增索要实拍\n6. 底部导航改通栏",
+  "publishedAt": "2026-12-10"
+}
