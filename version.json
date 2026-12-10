@@ -1,12 +1,12 @@
 {
-  "versionName": "1.6.34",
-  "versionCode": 59,
-  "md5": "327777e1c75195a4c4d7ccae75509de5",
+  "versionName": "1.6.35",
+  "versionCode": 60,
+  "md5": "ba3951d461246e352d0c86f6828ea004",
   "size": 26557157,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.34.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.34.apk",
-  "notes": "1. 订单列表卡直接显示可操作按钮\n2. 按钮状态由服务端实时判定\n3. 修复昵称保存\n4. 排序条补白底\n5. 详情新增索要实拍\n6. 底部导航改通栏\n7. 更新检查切到新分发站",
-  "changelog": "1. 订单列表卡直接显示可操作按钮；2. 按钮状态服务端实时判定；3. 修复昵称保存；4. 排序条补白底；5. 详情新增索要实拍；6. 底部导航改通栏；7. 更新检查切到新分发站",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.35.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.35.apk",
+  "notes": "1. 订单列表卡直接显示可操作按钮\n2. 按钮状态由服务端实时判定\n3. 修复昵称保存\n4. 排序条补白底\n5. 详情新增索要实拍\n6. 底部导航改通栏\n7. 更新检查切到新分发站\n8. 修正身份标签：个人卖家不再被标成企业商户",
+  "changelog": "1. 订单列表卡直接显示可操作按钮；2. 按钮状态服务端实时判定；3. 修复昵称保存；4. 排序条补白底；5. 详情新增索要实拍；6. 底部导航改通栏；7. 更新检查切到新分发站；8. 修正身份标签：个人卖家不再被标成企业商户",
   "force": false,
   "publishedAt": "2026-12-10"
 }
