@@ -1,15 +1,17 @@
 {
-  "versionName": "1.6.50",
-  "versionCode": 75,
-  "md5": "d78792df2be9551a24c19f5f5ce8db21",
-  "size": 19322055,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.50.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.50.apk",
+  "versionName": "1.6.51",
+  "versionCode": 76,
+  "md5": "23bec09da2923d9dc231290acb85a348",
+  "size": 19338439,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.51.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.51.apk",
   "notes": [
-    "身份证号校验提示不再特指最后一位：校验位算不过只说明号码里有一位不对，提示改成「身份证号好像有误，请核对一下是否输错」，引导整串核对",
-    "（1.6.49 已含）认证文案全面改软、证件照与营业执照支持现场拍照上传、审核时效写明 1–3 个工作日并推送消息中心"
+    "聊天消息加发送状态：发送中 / 发送失败·点击重试，失败消息保留在原位、重试不重复",
+    "会话列表摘要与聊天详情统一口径，商品卡型号占位不再显示内部文案",
+    "系统通知入口图标改为按未读数显示，去掉无未读时常亮的黄色感叹号",
+    "实名与企业认证表单改为字段下方就近报错，提交后自动滚动并聚焦第一处错误；正式包不再显示演示验证码文案"
   ],
-  "changelog": "身份证号校验提示不再特指最后一位：校验位算不过只说明号码里有一位不对，提示改成「身份证号好像有误，请核对一下是否输错」，引导整串核对；（1.6.49 已含）认证文案全面改软、证件照与营业执照支持现场拍照上传、审核时效写明 1–3 个工作日并推送消息中心",
+  "changelog": "聊天消息加发送状态（发送中 / 发送失败·点击重试，失败可原地重试不重复）；会话列表摘要与详情统一口径；系统通知图标按未读数显示；实名与企业认证表单就近报错并聚焦第一处错误；正式包移除演示验证码文案。",
   "force": false,
-  "publishedAt": "2026-12-10"
+  "publishedAt": "2026-12-11"
 }
