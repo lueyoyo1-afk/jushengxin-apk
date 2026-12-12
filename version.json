@@ -1,17 +1,17 @@
 {
-  "versionName": "1.6.64",
-  "versionCode": 89,
-  "md5": "57bec26224e2bcb2a10b4d1eeb51e65b",
-  "size": 19387591,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.64.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.64.apk",
+  "versionName": "1.6.66",
+  "versionCode": 91,
+  "md5": "94455f7fde7ce50d298e3f14eecc6982",
+  "size": 19420359,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.66.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.66.apk",
   "notes": [
-    "商品详情移除「索要实拍」按钮，主图区只保留图片与页码",
-    "「选择收货地址」页新增「编辑」入口，已有地址可直接修改并保存",
-    "订单详情收货信息展示完整手机号，不再只显示尾号",
-    "登录面板只保留一个微信登录入口，未开放微信接口时仍可正常登录"
+    "点「消息」不再弹出整屏登录页：先看到消息页，页内给「登录查看」，登录完回到消息页",
+    "搜索结果页与首页结果区的白卡片去掉，品类胶囊直接浮在页底色上",
+    "消息列表里 Need%20stock%20today 这类编码乱码已还原成正常文字",
+    "设置页重做：分组更清楚、整页可滚动，新增账号注销申请与「关于巨省芯」"
   ],
-  "changelog": "按电商页面口径收敛四处细节：商品详情去掉索要实拍按钮；地址选择页可直接编辑已有地址；订单收货信息完整显示手机号；登录面板合并为一个微信登录入口，并清理重复与不合适的提示文案。",
+  "changelog": "把消息入口的登录拦截改成页内引导（原来点一下底栏就整屏换登录页，登录完还落在首页）；去掉分类区那层满宽白卡片；会话预览里的 URL 编码还原成正常文字；设置页按四组重排，补上注销申请与关于页。",
   "force": false,
   "publishedAt": "2026-12-12"
 }
