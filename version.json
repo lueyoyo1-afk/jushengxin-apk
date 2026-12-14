@@ -1,16 +1,17 @@
 {
-  "versionName": "1.6.71",
-  "versionCode": 96,
-  "md5": "a3a6f1c9da8f55076f28f6c140e7c7af",
-  "size": 19469511,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.71.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.71.apk",
+  "versionName": "1.6.72",
+  "versionCode": 97,
+  "md5": "8793c5b21860e5587bae3fe431417258",
+  "size": 19502279,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.72.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.72.apk",
   "notes": [
-    "分类结果页顶部收成一条：原来是「搜索栏 + 品类条 + 标题计数 + 一排排序胶囊」四层叠着，占掉近四分之一屏。现在标题、条数、排序、筛选压在同一行，排序从四个摊开的胶囊收成一枚下拉（当前排序名仍显示在按钮上，不展开也知道按什么排）。同样高度多露半张商品卡。",
-    "详情页往下滑时价格不再消失：原来滚到阶梯价、店铺、参数、评价这一段，价格、库存、起订量全都滚出屏幕，想确认「这个价还能不能买到这个量」得滑回顶部再滑下来。现在顶栏下多一条 48dp 的窄条，常驻「价格 / 库存 / 起订」，点一下回到顶部。",
-    "首页推荐流保持原样：那边没有搜索栏和品类条压着，四个排序胶囊摊开反而一眼能选，不动。"
+    "购物车结算修好了：原来勾 5 件点「去结算」，只有第 1 件进确认页，另外 4 件被静默丢掉。现在勾几件就全部进结算页，按卖家分组、每组给小计，一次提交按卖家生成多张待付款订单。",
+    "结算页可以按起订量调整数量：目录里大量商品起订 100 / 1000，购物车按 1 件暂存，直接提交必然被退回。进结算页时低于起订量的会自动抬到起订量并给出提示，行内还能继续加减（上限是加购时的可售数）。",
+    "部分成功不会白丢：多张单里有的成功有的失败时，成功的直接生成订单并从购物车移除，失败的留在页面上并标出原因（如库存不足），改完可以当场重试。不做整批回滚 —— 回滚会把已经建好的单删掉，比部分成功更让人懵。",
+    "购物车金额与结算页对齐：原来购物车底部直接拿浮点单价相乘求和，¥3.25 + ¥2.45 + ¥9.90×10 会显示 104.69，而结算页按分计算是 104.70。现在两处都按「单价先收敛到分再乘数量」计算，不再差一分。"
   ],
-  "changelog": "分类结果页（带 categoryId 的搜索结果页）头部由四层压为三层：ResultHead 新增 compact 单行形态，标题、条数、排序、筛选、布局切换同排；排序由四个横向 chip 改为下拉胶囊（Material DropdownMenu，收起态显示当前排序名），省出约 44dp 竖向空间。首页推荐流仍走两行形态，未受影响。详情页新增参数吸顶条：LazyColumn 滚动到 firstVisibleItemIndex >= 2（主图与价格卡翻过）后，在 app bar 下沿淡入一条 48dp 的条，常驻「单价 / 库存 / 起订量」，整条可点，点击 animateScrollToItem(0) 回到顶部；用列表索引而非像素阈值判断，避免图片比例不同导致出现时机漂移。",
+  "changelog": "新增 Dest.Checkout 与 CheckoutScreen / CheckoutViewModel：购物车结算从「逐条进单商品确认页」改为「一次进多商品结算页」。条目按 sellerId 分组（一张 intent-order 绑一个 sellerId + 一个 supplyId，发货、售后、纠纷、抽检都挂在单上，不同卖家无法合并成一张单），组内给行小计与组小计，底部给总合计。提交时因后端无批量接口，端上串行调用 POST /intent-order 逐件建单：成功的条目从 CartStore 移除（避免重复下单），失败的保留并携带 readable() 错误原因，用户可当场改数量重试；全部成功才跳「待付款」，部分成功留在本页。结算页行内新增数量步进器，下限 minOrderQty、上限加购时 qtyAvailable，进入页面时对低于起订量或超库存的数量做一次收敛并在顶部说明。AddressPicker 增加 checkoutSig，按结算页 / 单商品下单页分流回填目标。CartScreen 结算条总额改为 BigDecimal 逐行进位到分后求和，与结算页、服务端计价口径统一。CreateOrderScreen 的 formatAmount 与 AddressCard 提升为 internal 供结算页复用，单商品下单页逻辑未改动。",
   "force": false,
   "publishedAt": "2026-12-14"
 }
