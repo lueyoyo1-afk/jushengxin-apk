@@ -1,17 +1,17 @@
 {
-  "versionName": "1.6.72",
-  "versionCode": 97,
-  "md5": "8793c5b21860e5587bae3fe431417258",
+  "versionName": "1.6.73",
+  "versionCode": 98,
+  "md5": "ceb41a15c1e1b361e2f6aeb408b635ec",
   "size": 19502279,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.72.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.72.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.73.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.73.apk",
   "notes": [
-    "购物车结算修好了：原来勾 5 件点「去结算」，只有第 1 件进确认页，另外 4 件被静默丢掉。现在勾几件就全部进结算页，按卖家分组、每组给小计，一次提交按卖家生成多张待付款订单。",
-    "结算页可以按起订量调整数量：目录里大量商品起订 100 / 1000，购物车按 1 件暂存，直接提交必然被退回。进结算页时低于起订量的会自动抬到起订量并给出提示，行内还能继续加减（上限是加购时的可售数）。",
-    "部分成功不会白丢：多张单里有的成功有的失败时，成功的直接生成订单并从购物车移除，失败的留在页面上并标出原因（如库存不足），改完可以当场重试。不做整批回滚 —— 回滚会把已经建好的单删掉，比部分成功更让人懵。",
-    "购物车金额与结算页对齐：原来购物车底部直接拿浮点单价相乘求和，¥3.25 + ¥2.45 + ¥9.90×10 会显示 104.69，而结算页按分计算是 104.70。现在两处都按「单价先收敛到分再乘数量」计算，不再差一分。"
+    "价格不再重复显示：结算页每一行原来左边写「¥3.25/个」、右边又写一遍「¥3.25」，买 1 件时两个数是同一个；下面还跟一条「小计 ¥3.25」，同一个金额排了三遍。现在数量是 1 就不重复写金额，只有一组一件的卖家也不再出小计行。",
+    "起订量默认就是起订量：点「立即下单」进确认页，数量直接落在起订量上（起订 500 就是 500），减号到起订量为止，手输低于起订量的数字会在离开输入框时自动抬回去，并当场提示「起订 500 个，数量不能少于起订量」。",
+    "部分成功的提示改成看得见的样子：原来是一张白卡里一行灰字，提交按钮在页面底部，点完视线还在底部，顶部那行字根本注意不到。现在改成琥珀色提示条加图标、两行说明，并且会自动滚回顶部；没下单成功的商品在标题后挂「未下单」红标，失败原因就写在那件商品下面。",
+    "结算页数量步进器旁边补了一行「起订 500 个起」，说明为什么减不动。"
   ],
-  "changelog": "新增 Dest.Checkout 与 CheckoutScreen / CheckoutViewModel：购物车结算从「逐条进单商品确认页」改为「一次进多商品结算页」。条目按 sellerId 分组（一张 intent-order 绑一个 sellerId + 一个 supplyId，发货、售后、纠纷、抽检都挂在单上，不同卖家无法合并成一张单），组内给行小计与组小计，底部给总合计。提交时因后端无批量接口，端上串行调用 POST /intent-order 逐件建单：成功的条目从 CartStore 移除（避免重复下单），失败的保留并携带 readable() 错误原因，用户可当场改数量重试；全部成功才跳「待付款」，部分成功留在本页。结算页行内新增数量步进器，下限 minOrderQty、上限加购时 qtyAvailable，进入页面时对低于起订量或超库存的数量做一次收敛并在顶部说明。AddressPicker 增加 checkoutSig，按结算页 / 单商品下单页分流回填目标。CartScreen 结算条总额改为 BigDecimal 逐行进位到分后求和，与结算页、服务端计价口径统一。CreateOrderScreen 的 formatAmount 与 AddressCard 提升为 internal 供结算页复用，单商品下单页逻辑未改动。",
+  "changelog": "结算页价格去重：CheckoutLine 行金额仅在 qty > 1 时显示（数量为 1 时行金额等于左侧单价，重复）；单商品组不再渲染「小计」行（组小计等于该行金额）。CheckoutState 增加 noticeHint，部分成功时改为两行文案（结果 + 下一步怎么做），顶部提示由 JsxCard 灰字改为 NoticeBanner：warnSoft 底 + WarningAmber 图标 + 描边，并由 CheckoutScreen 的 LaunchedEffect 在出现提示时 animateScrollTo(0)（提交按钮在底部，不滚回顶部等于没提示）。失败行标题后加 FailedTag「未下单」。CreateOrderScreen 的 QuantityStepper 增加 min 参数：减号下限改为起订量，输入框 onFocusChanged 失焦时把低于起订量的手输值抬回起订量（不在每次按键夹紧，否则输 100 的第一下会被抬成 1000），低于起订量时行内给红字提示。",
   "force": false,
   "publishedAt": "2026-12-14"
 }
