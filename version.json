@@ -1,16 +1,16 @@
 {
-  "versionName": "1.6.77",
-  "versionCode": 102,
-  "md5": "25f49369de771bfcb94d3ccfec498a2c",
+  "versionName": "1.6.78",
+  "versionCode": 103,
+  "md5": "b8f3aff9007663f2f270c03a7b31265d",
   "size": 19535047,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.77.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.77.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.78.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.78.apk",
   "notes": [
-    "底部「我的」上有红点了：只要还有没付的订单，不管你在首页、求购还是消息页，底栏最右边那个图标右上角都会亮一个红点。切到「我的」时它熄灭（你已经看到了），切走又亮回来；付完或者订单超时关闭后自动消失。",
-    "「我的」页订单四格的数字放大了：原来是 11sp 灰字，四格里那个「1」几乎看不见。现在 15sp 加粗，待付款那一格标红 —— 它是四格里唯一「不做就会失去」的一件事（30 分钟未付自动关单）。",
-    "红点只亮不计数：底栏已经有购物车的数字角标，再来一个数字，两个计数并排会互相抢；红点只回答「有没有」，具体几笔看「我的」页那格。"
+    "修掉「红点跟着 tab 走」：原来切到「我的」时红点会熄灭，切走又亮起来 —— 同一个待付款状态，在首页说有、在「我的」说没有，看起来像红点在闪。现在红点只看有没有没付的钱，跟你在哪一页无关。",
+    "选中「我的」时红点改贴在深墨圆的右上角：那个位置的原位图标已经让位给圆，红点留在原处会悬空。位置由圆的实际坐标直接算，切 tab 时跟着圆一起滑过去，不会先闪一下再归位。",
+    "「我的」页的待付款数字也会自己更新了：从订单页付完款切回来，宫格原来还停在上次的数字，现在跟着底栏同一个数据源走，宫格和红点永远说同一句话。"
   ],
-  "changelog": "底栏「我的」新增待付款红点：新增 OrderBadgeStore（MutableStateFlow<Int>）作为唯一数据源，订单页 loadCounts()/我的页 MeViewModel/TabUnreadViewModel 的 20s 轮询三处写入，JsxBottomBar 新增 meDot 参数只读。红点 8dp、JsxC.up、1.2dp 白描边，位置按格心 +9dp/图标中心 -9dp 计算（BarGeo.meDotSize/meDotOffsetX/Y），选中「我的」时不画。MeScreen.CountLine 字号 11sp→15sp、SemiBold、0 值用 ink4，OrderCell 标签 11sp→12sp，待付款格传 highlight 走 danger。",
+  "changelog": "修复「我的」红点不随状态走：JsxBottomBar 去掉 meIndex != selectedIndex 的隐藏条件，改为与购物车角标同一套「圆靠近时被带走」的位置插值（新增 BarGeo.meDotOnKnob = 13dp，中心贴深墨圆 45° 外缘，一半压圆一半探出）。MeViewModel 新增 init 订阅 OrderBadgeStore.payCount，把待付款同步进 ui.counts.pay —— 切 tab 不重建页面（tab 共用 contentKey），原来只有进入页面时才刷新，付款后切回宫格数字会滞后。counts 拉取失败时待付款沿用 store 旧值，避免宫格清零而红点还亮。",
   "force": false,
   "publishedAt": "2026-12-14"
 }
