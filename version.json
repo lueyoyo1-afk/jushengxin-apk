@@ -1,16 +1,16 @@
 {
-  "versionName": "1.6.76",
-  "versionCode": 101,
-  "md5": "a191d452ba0887cf3e4a8e50cbeec692",
+  "versionName": "1.6.77",
+  "versionCode": 102,
+  "md5": "25f49369de771bfcb94d3ccfec498a2c",
   "size": 19535047,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.76.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.76.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.77.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.77.apk",
   "notes": [
-    "「待付款」上有数字了：订单页顶部 tab 里，「待付款」后面直接跟一个红色数字，扫一眼就知道还有几笔没付 —— 不用再一张张卡片去看右上角那个灰标签。付掉一笔数字跟着减，付完自动消失，不占位置。",
-    "只标待付款，不标待发货和待收货：那两个是卖家发货和物流在推进，数字变大不代表你要做什么；三个都标红，最急的那件反而淹在一排数字里，看不出该先干哪个。",
-    "数字与「我的」页四宫格同一口径：有才显示、没有不画。区别只在颜色 —— 宫格用深墨（统计），这里用红（待付款有时效，30 分钟未付会自动关单）。"
+    "底部「我的」上有红点了：只要还有没付的订单，不管你在首页、求购还是消息页，底栏最右边那个图标右上角都会亮一个红点。切到「我的」时它熄灭（你已经看到了），切走又亮回来；付完或者订单超时关闭后自动消失。",
+    "「我的」页订单四格的数字放大了：原来是 11sp 灰字，四格里那个「1」几乎看不见。现在 15sp 加粗，待付款那一格标红 —— 它是四格里唯一「不做就会失去」的一件事（30 分钟未付自动关单）。",
+    "红点只亮不计数：底栏已经有购物车的数字角标，再来一个数字，两个计数并排会互相抢；红点只回答「有没有」，具体几笔看「我的」页那格。"
   ],
-  "changelog": "订单页 tab 行给「待付款」加数量：OrdersScreen 的 tab 循环内按 counts.pay 渲染红色数字（JsxT.num 等宽 + FontWeight.Bold，12sp），>99 显示 99+，仅买家视角且 >0 时渲染；chip 内容从单个 Text 改为 Row（Text + 4dp Spacer + 数字）。counts 在每次列表刷新与付款成功后由 repo.counts() 重拉，因此付款一笔数字即递减、付完消失。未给待发货/待收货加数字：一是不代表买家有动作，二是三个都标会把最急的待付款淹掉。",
+  "changelog": "底栏「我的」新增待付款红点：新增 OrderBadgeStore（MutableStateFlow<Int>）作为唯一数据源，订单页 loadCounts()/我的页 MeViewModel/TabUnreadViewModel 的 20s 轮询三处写入，JsxBottomBar 新增 meDot 参数只读。红点 8dp、JsxC.up、1.2dp 白描边，位置按格心 +9dp/图标中心 -9dp 计算（BarGeo.meDotSize/meDotOffsetX/Y），选中「我的」时不画。MeScreen.CountLine 字号 11sp→15sp、SemiBold、0 值用 ink4，OrderCell 标签 11sp→12sp，待付款格传 highlight 走 danger。",
   "force": false,
   "publishedAt": "2026-12-14"
 }
