@@ -1,21 +1,16 @@
 {
-  "versionName": "1.6.74",
-  "versionCode": 99,
-  "md5": "b6b8c5563edccb34bb25e75dd713bbee",
-  "size": 19518663,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.74.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.74.apk",
+  "versionName": "1.6.75",
+  "versionCode": 100,
+  "md5": "7fc850879748d63694a80c473064d389",
+  "size": 19535047,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.75.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.75.apk",
   "notes": [
-    "切换底部 tab 不再「弹一下」：原来每切一个 tab，整块画面（连浮动底栏一起）会被重建，旧底栏淡出、新底栏淡入，各自还带着约 16dp 的上浮位移，看起来就是屏幕跳了一下。现在底栏原地不动，只有内容做淡入 + 6dp 上浮。",
-    "移出购物车可以撤销了：删除入口是卡片右上角的小垃圾桶，误触一次就永久丢一条，而购物车只有本机一份。现在删掉后底部浮出一条「已移出「型号」· 撤销」，4 秒内点撤销可以放回原位。",
-    "商品图淡入：原来图片是从灰色占位直接跳出来的，首屏和滚动时都在闪。现在 180ms 淡入。",
-    "加购后按钮自己回答「点上了吗」：原来只有一条底部提示，视线在按钮上根本看不到。现在按钮图标变成绿色对勾、1 秒后复原，回到 tab 时购物车角标还会弹一下。",
-    "下单成功有确认瞬间：全部建单成功后先显示绿色对勾「订单已生成」，再跳到待付款列表，不会「画面突然变成订单列表」。",
-    "合计金额改成滚动换字，改数量时不再硬切。",
-    "数量加减支持长按连加：起订量常见 500 / 1000，原来只能一下一下点，现在按住不放会持续增加（按下即生效，0.4 秒后每 90 毫秒加一次）。",
-    "首屏骨架屏改成淡出，不再出现「骨架消失 → 空一帧 → 卡片淡入」的三段跳。"
+    "待付款可以一次付清了：购物车按卖家拆单，一次结算会生成好几张订单，但付款原来只能一张一张点「去付款」。现在待付款页顶部有一条汇总 ——「共 N 笔待付款 · 合计 ¥X」，点右边的按钮一次确认全部付掉。哪一笔没成功会单独留在列表里并说明原因，已经付成功的不会退回去。",
+    "付款前先把总额摊开：确认弹窗把合计金额单独放大一行（不是夹在说明文字里），下面写清付款后各笔订单分别进入待发货、物流与售后仍按卖家分别处理。只有一笔订单时，按钮和标题会说「去支付 / 确认付款」，不叫「合并」。",
+    "消息列表的店铺头像不再跟着你变：没上传店铺 logo 的店，服务端不再回退成买家自己的头像，改由界面显示店名首字 —— 之前只改了界面兜底，这次服务端也改了（随本次后端部署生效）。"
   ],
-  "changelog": "Tab 转场重构：JsxApp 外层 AnimatedContent 增加 contentKey，四个 tab 共用一个 key（TAB_CONTENT_KEY），切 tab 不再重建 MainTabs（含浮动底栏），内容层转场下移到 MainTabs / SellerTabs 内部的 AnimatedContent（fadeIn 180 + slideInVertically 高度/130 ≈ 6dp，exit fadeOut 110），并用 ContentTransform.using(null) 关掉容器尺寸补间（默认 SizeTransform 会在两页高度不同时把整层高度做补间）。购物车删除增加撤销：CartStore.restore(item, index) 按原位置插回，CartViewModel 记录 RemovedCartItem（条目 + 原下标），CartScreen 底部浮出 UndoBar（深色胶囊 + 撤销），4 秒自动收起，空车时贴底栏、有车时贴结算条。Photo 与 Avatar 的 AsyncImage 改为 ImageRequest + crossfade(180)。详情页 ActionIcon 增加 tintOverride，加购后图标换 Check、变 JsxC.ok、1 秒复原；TabBarMotion 增加 lastCartCount / badgePulse，件数增加时角标 snapTo(1.45) 再弹回。CheckoutScreen 增加 SuccessOverlay（绿勾 + 已生成 N 张订单，750ms 后跳转）。新增 theme/RollingText（AnimatedContent 上下滑换字），用于购物车与结算页合计。新增 Modifier.repeatClick（按下即触发 + 长按 420ms 后每 90ms 连发，自带 pressScale，通过 PressInteraction 手动驱动按压态），接入两处数量步进器。首页骨架屏 item 加 animateItem()，退场走淡出。",
+  "changelog": "待付款页新增合并付款：OrdersScreen 在 tab 行下方加 PayBatchBar（共 N 笔待付款 + 合计金额 + 主按钮），只在买家「待付款」tab 且存在 canPay 订单时显示；合计按服务端每单 amount 逐张相加（BigDecimal，端上不重算优惠），超过一页时文案改「本页 N 笔」。点击弹自绘确认弹窗 PayBatchDialog（圆角卡片 + 金额放大 + 取消/确认双按钮，与购物车「修改数量」同构，不用 Material AlertDialog），确认后走 POST /intent-order/pay-batch。后端抽出 _pay_one_demo 供单笔与批量共用同一套判据（买家校验、已结束拦截、条件 UPDATE 防重复支付、沙箱落库、流水），批量接口逐单独立成功、不做整批回滚，返回 paid/failed。OrderRepository 增 payBatch 与 BatchPayResult，OrderItem 增 amount 数值字段。单笔时按钮文案降级为「去支付」、弹窗标题「确认付款」。",
   "force": false,
   "publishedAt": "2026-12-14"
 }
