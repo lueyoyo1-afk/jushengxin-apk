@@ -1,17 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.89.apk",
-  "md5": "c7ca839a4ff1bb12d35812b05b482c04",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.90.apk",
+  "md5": "d448e975971553c4a5a9181d5a66f6d2",
   "size": 19584199,
   "publishedAt": "2026-12-15",
   "notes": [
-    "订单页按拼多多口径重排：顶部改为文字下划线标签，卡片重排为「店铺+进店 / 状态文字 / 72dp 图 / 规格×数量 / 价格」；订单编号移出列表。",
-    "按钮主次修正：只有去付款是深墨实心，其余主操作用深墨描边、次操作用浅灰描边；待收货新增「查看物流」，确认收货前增加二次确认。",
-    "新增待付款倒计时、自动确认收货天数、物流轨迹摘要；「更多」面板收拢修改地址/申请售后/联系卖家；列表支持上拉加载更多。",
-    "催发货去掉 24 小时门槛（需配合新版服务端）：待发货即可催；服务端列表新增最新物流摘要与改地址判据。"
+    "订单卡片收紧：商品图 60dp，价格与数量独立成右列，状态信息只留一行（自动确认收货天数移入物流面板），列表间距更紧凑。",
+    "「更多」改成底部小菜单：横排图标 + 文字，高度随内容，不再撑出半屏空白。",
+    "「查看物流」重做：顶部状态卡（运输中/已签收、快递公司、单号、发货时间）+ 竖向连线时间线，最新节点高亮。",
+    "买家订单页去掉「我卖出的」切换按钮，不再串卖家端功能。"
   ],
-  "versionCode": 114,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.89.apk",
+  "versionCode": 115,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.90.apk",
   "force": false,
-  "versionName": "1.6.89",
-  "changelog": "订单页拼多多口径改版：文字下划线标签、卡片信息层级重排、按钮主次与查看物流/更多面板/确认收货二次确认、倒计时与物流摘要、上拉加载更多；服务端 canUrge 去 24h 门槛、列表补 latestTraceText/canEditReceiver、待签收文案改待收货。"
+  "versionName": "1.6.90",
+  "changelog": "订单页二次收紧：卡片更紧凑、价格数量分列；更多改为小菜单；查看物流改为状态卡+时间线；去掉买家页我卖出的入口。"
 }
