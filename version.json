@@ -1,15 +1,15 @@
 ﻿{
-    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.85.apk",
-    "md5":  "f213965e78b86772438cd9dcdf3047d7",
-    "size":  27837521,
+    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.86.apk",
+    "md5":  "6842d6aa04b683ddc6e41a9b4d2f06da",
+    "size":  28547206,
     "publishedAt":  "2026-12-15",
     "notes":  [
-                  "更新包下载加了自绘进度卡：真实百分比、已下载/总大小、取消按钮，不再依赖通知栏权限。",
-                  "修复安装完新版后再次跳转安装页的重复安装问题。"
+                  "更新包下载改为端上自绘进度卡：真实百分比、已下载量/总量、取消按钮，不再依赖通知栏权限。",
+                  "修复装完新版后重复跳转安装页：严格匹配下载 ID + APK 幂等标记 + 版本兜底 + 完成广播兜底。"
               ],
-    "versionCode":  110,
-    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.85.apk",
+    "versionCode":  111,
+    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.86.apk",
     "force":  false,
-    "versionName":  "1.6.85",
-    "changelog":  "应用内更新：端上每 250ms 轮询 DownloadManager 真实字节数自绘进度；安装改为严格匹配下载 ID + APK 路径幂等标记 + 版本兜底，杜绝二次跳转。"
+    "versionName":  "1.6.86",
+    "changelog":  "下载进度每 250ms 轮询系统下载器真实字节数；安装以 APK 路径 token 幂等，广播与轮询双路径也只拉起一次安装器。"
 }
