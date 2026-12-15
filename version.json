@@ -1,16 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.97.apk",
-  "md5": "3a1f81ffd6c6874e01333026ac9219f7",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.98.apk",
+  "md5": "81daa7f5fa052d6d0b34b40fc20a1a23",
   "size": 19633351,
   "publishedAt": "2026-12-15",
   "notes": [
-    "已取消 / 已关闭 / 已退款 / 未接受的订单不再显示四段履约进度，改成「下单 → 已取消/已关闭」两节点。",
-    "物流详情页补上商品信息和收货信息两张卡，时间线较短时下半屏不再空。",
-    "订单详情滚动区底部多留 12dp，滚到底最后一行不被底部操作条压住。"
+    "商品详情顶栏重做：去掉三个白色圆形按钮和看不出用途的「···」，只留返回、标题、分享、收藏。",
+    "「联系卖家」回到店铺卡里的带字按钮；「举报该商品」移到底部明文入口。",
+    "新增商品分享面板（预览 + 复制链接 + 系统分享）和分享落地页：好友打开能看到商品，底部选择「打开软件」或「下载 App」，打开软件支持 jsx://supply/{id} 深链直落详情页。"
   ],
-  "versionCode": 122,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.97.apk",
+  "versionCode": 123,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.98.apk",
   "force": false,
-  "versionName": "1.6.97",
-  "changelog": "取消单不再显示履约进度；物流详情补商品/收货卡。"
+  "versionName": "1.6.98",
+  "changelog": "详情顶栏重做、商品分享落地页与打开 App 深链。"
 }
