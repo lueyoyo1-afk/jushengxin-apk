@@ -1,16 +1,16 @@
 {
-  "versionName": "1.6.78",
-  "versionCode": 103,
-  "md5": "b8f3aff9007663f2f270c03a7b31265d",
+  "versionName": "1.6.79",
+  "versionCode": 104,
+  "md5": "4f7d5d004501eda5fcae01a46e906552",
   "size": 19535047,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.78.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.78.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.79.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.79.apk",
   "notes": [
-    "修掉「红点跟着 tab 走」：原来切到「我的」时红点会熄灭，切走又亮起来 —— 同一个待付款状态，在首页说有、在「我的」说没有，看起来像红点在闪。现在红点只看有没有没付的钱，跟你在哪一页无关。",
-    "选中「我的」时红点改贴在深墨圆的右上角：那个位置的原位图标已经让位给圆，红点留在原处会悬空。位置由圆的实际坐标直接算，切 tab 时跟着圆一起滑过去，不会先闪一下再归位。",
-    "「我的」页的待付款数字也会自己更新了：从订单页付完款切回来，宫格原来还停在上次的数字，现在跟着底栏同一个数据源走，宫格和红点永远说同一句话。"
+    "修掉「下单后订单页要下拉才看得到」：以前从购物车结算下单会直接跳到订单页「待付款」，但那里显示「这个状态下没有订单」，必须手动下拉刷新一次才出现。现在下单成功就通知订单页自动更新，不用再刷。",
+    "「立即下单」同样修复：单商品下单成功后跳详情页，再退回订单页也能立刻看到新单，不会停在旧的空列表。",
+    "多卖家拆单、底栏红点和「我的」页宫格数字一起跟上：一次结算生成几张单，进了「待付款」就显示几张；付完钱红点和数字同步归零。"
   ],
-  "changelog": "修复「我的」红点不随状态走：JsxBottomBar 去掉 meIndex != selectedIndex 的隐藏条件，改为与购物车角标同一套「圆靠近时被带走」的位置插值（新增 BarGeo.meDotOnKnob = 13dp，中心贴深墨圆 45° 外缘，一半压圆一半探出）。MeViewModel 新增 init 订阅 OrderBadgeStore.payCount，把待付款同步进 ui.counts.pay —— 切 tab 不重建页面（tab 共用 contentKey），原来只有进入页面时才刷新，付款后切回宫格数字会滞后。counts 拉取失败时待付款沿用 store 旧值，避免宫格清零而红点还亮。",
+  "changelog": "修复建单后订单列表陈旧：根因是订单页 VM 用 orders-{view}-{tab} 固定 key 缓存（无 NavHost，ViewModelStoreOwner 在外层），pop 后重新 push 不重建、init 只拉一次；且下单链路从不发 OrderEvents.orderChanged，订单页订阅了也收不到。主修：CheckoutViewModel 建单循环捕获 create() 返回的真实订单 id（原来只记 supplyId、丢弃返回值），成功后广播 orderChanged(第一张单 id)；CreateOrderViewModel 单商品下单成功后同样广播。详情页/底栏红点/我的页宫格同源跟上（OrdersViewModel.refresh 内 loadCounts 写 OrderBadgeStore）。兜底：OrdersViewModel 记 lastLoadedAt（elapsedRealtime），新增 refreshIfStale()，OrdersScreen 加 LaunchedEffect(Unit) 调用，超过 5 秒才拉且走无骨架刷新，避免从详情页返回闪骨架。",
   "force": false,
-  "publishedAt": "2026-12-14"
+  "publishedAt": "2026-12-15"
 }
