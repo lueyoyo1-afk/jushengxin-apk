@@ -1,17 +1,15 @@
 ﻿{
-    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.84.apk",
-    "md5":  "9d1789407f1107947b6d4822b87d420f",
-    "size":  27821137,
+    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.85.apk",
+    "md5":  "f213965e78b86772438cd9dcdf3047d7",
+    "size":  27837521,
     "publishedAt":  "2026-12-15",
     "notes":  [
-                  "订单会话改为按订单展示，列表和聊天页都能看到订单号、金额和状态；从订单详情发起会话自动关联订单。",
-                  "聊天页点头像和顶栏均可直达对方主页；自己的头像进公开个人主页，不再误进「我的」设置页。",
-                  "订单列表和详情页新增「申请退款」；待发货订单卖家 24 小时未确认，系统自动原路退款，无需平台介入。",
-                  "模拟器改为 Windows 定时任务每 2 分钟看护，掉线自动拉起并保持在线。"
+                  "更新包下载加了自绘进度卡：真实百分比、已下载/总大小、取消按钮，不再依赖通知栏权限。",
+                  "修复安装完新版后再次跳转安装页的重复安装问题。"
               ],
-    "versionCode":  109,
-    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.84.apk",
+    "versionCode":  110,
+    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.85.apk",
     "force":  false,
-    "versionName":  "1.6.84",
-    "changelog":  "1.6.84 补上 selfUserId 的 /user/profile 兜底：即使云后端未升级，自己的头像也能进公开个人主页。后端请上传本次重建的云托管部署包。"
+    "versionName":  "1.6.85",
+    "changelog":  "应用内更新：端上每 250ms 轮询 DownloadManager 真实字节数自绘进度；安装改为严格匹配下载 ID + APK 路径幂等标记 + 版本兜底，杜绝二次跳转。"
 }
