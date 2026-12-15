@@ -1,15 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.96.apk",
-  "md5": "8f05d0691790b179a9930911f5caeb45",
-  "size": 19616967,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.97.apk",
+  "md5": "3a1f81ffd6c6874e01333026ac9219f7",
+  "size": 19633351,
   "publishedAt": "2026-12-15",
   "notes": [
-    "订单详情顶部改回全站同色：状态栏和顶栏纯白，往下由白过渡到页面底色，去掉之前的冷蓝色洗。",
-    "白顶栏和状态头仍是同一块底，没有硬切线。"
+    "已取消 / 已关闭 / 已退款 / 未接受的订单不再显示四段履约进度，改成「下单 → 已取消/已关闭」两节点。",
+    "物流详情页补上商品信息和收货信息两张卡，时间线较短时下半屏不再空。",
+    "订单详情滚动区底部多留 12dp，滚到底最后一行不被底部操作条压住。"
   ],
-  "versionCode": 121,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.96.apk",
+  "versionCode": 122,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.97.apk",
   "force": false,
-  "versionName": "1.6.96",
-  "changelog": "详情页顶部色调改回全站同色（白 → 页面底色），不再偏蓝。"
+  "versionName": "1.6.97",
+  "changelog": "取消单不再显示履约进度；物流详情补商品/收货卡。"
 }
