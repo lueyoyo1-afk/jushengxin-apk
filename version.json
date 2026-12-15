@@ -1,18 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.94.apk",
-  "md5": "8ba8ffbf09f353268c1d1b4f05599354",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.95.apk",
+  "md5": "753befef9c890f8742fab24e15d2ed48",
   "size": 19633351,
   "publishedAt": "2026-12-15",
   "notes": [
-    "订单详情页版式收口：顶部状态头改贴顶通栏淡墨渐变，去掉圆角与左右边距。",
-    "收货信息、商品、合计、次要操作合并进一张大卡；地址可改时整行可点带右尖括号。",
-    "物流卡压成两行（最新轨迹 + 时间 / 快递信息 + 查看物流），不再重复单号。",
-    "次要操作从悬浮胶囊改为大卡底部右侧小描边按钮行；底部操作条加 1px 分隔线。",
-    "订单动态里的 auto_confirm 等原始英文标识转为中文（系统自动接单）。"
+    "订单详情顶部顶栏改透明，与状态头共用一条连续浅墨渐变，去掉白顶栏与蓝灰头之间的硬切线；颜色改中性浅灰不偏冷蓝。",
+    "「已付款」从白胶囊降级为小字，不再抢状态大字的主次；状态头内边距收紧。",
+    "底部操作条两个按钮改等宽撑满，去掉中间一大段空白。"
   ],
-  "versionCode": 119,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.94.apk",
+  "versionCode": 120,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.95.apk",
   "force": false,
-  "versionName": "1.6.94",
-  "changelog": "订单详情页版式收口：通栏状态头、地址+商品合并大卡、物流条两行、按钮行贴底。"
+  "versionName": "1.6.95",
+  "changelog": "详情页顶部融合为连续底色、底部按钮等宽撑满。"
 }
