@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>巨省芯 · 商品分享</title>
+<style>
+  :root{
+    --brand:#0E1B2C; --accent:#0E7490; --bg:#F5F6F8; --card:#fff;
+    --ink:#0E1B2C; --ink2:#5A6675; --ink3:#6B7684; --ink4:#828C9A;
+    --line:#E3E7ED;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg)}
+  body{
+    color:var(--ink);
+    font:400 14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+    padding-bottom:110px;
+  }
+  .topbar{
+    position:sticky;top:0;z-index:10;background:#fff;
+    display:flex;align-items:center;gap:10px;padding:10px 14px;
+    border-bottom:1px solid var(--line);
+  }
+  .mark{
+    width:30px;height:30px;border-radius:9px;background:var(--brand);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;
+  }
+  .topbar h1{font-size:15px;margin:0;font-weight:700;flex:1}
+  .topbar .sub{font-size:11px;color:var(--ink4)}
+  .wrap{max-width:520px;margin:0 auto;padding:10px 12px 0}
+  .gallery{
+    display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+    border-radius:14px;background:#fff;border:1px solid var(--line);
+    aspect-ratio:1/1;scrollbar-width:none;
+  }
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery img{width:100%;height:100%;object-fit:cover;flex:0 0 100%;scroll-snap-align:center;background:#eef1f4}
+  .noimg{width:100%;display:flex;align-items:center;justify-content:center;color:var(--ink4);font-size:13px}
+  .priceCard{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;
+  }
+  .priceRow{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .price{font-size:30px;font-weight:800;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+  .price small{font-size:14px;font-weight:600;margin-right:1px}
+  .unit{font-size:12px;color:var(--ink3)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .tag{
+    font-size:11px;padding:2px 7px;border-radius:5px;line-height:1.5;
+    background:#F1F4F8;color:var(--ink2);border:1px solid var(--line);
+  }
+  .tag.ok{background:#ECFDF5;color:#059669;border-color:#C7F0DD}
+  .title{font-size:18px;font-weight:700;margin:12px 0 0;line-height:1.4;word-break:break-word}
+  .meta{font-size:12px;color:var(--ink3);margin-top:6px}
+  .grid{
+    display:flex;margin-top:12px;border-top:1px solid var(--bg);padding-top:12px;
+  }
+  .grid .cell{flex:1;text-align:center}
+  .grid .cell + .cell{border-left:1px solid var(--bg)}
+  .grid .k{font-size:11px;color:var(--ink4)}
+  .grid .v{font-size:14px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums;word-break:break-word}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;
+  }
+  .card h2{font-size:13px;margin:0 0 8px;color:var(--ink3);font-weight:600}
+  .shop{display:flex;align-items:center;gap:10px}
+  .avatar{
+    width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex:0 0 auto;
+  }
+  .shop .name{font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .shop .name .tag{padding:1px 5px;font-size:10px}
+  .shop .desc{font-size:11.5px;color:var(--ink3);margin-top:2px}
+  .remark{font-size:13px;color:var(--ink2);line-height:1.7;white-space:pre-wrap;word-break:break-word}
+  .state{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:40px 16px;
+    text-align:center;color:var(--ink3);font-size:13px;margin-top:10px;
+  }
+  .bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;
+    border-top:1px solid var(--line);
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  }
+  .bar .inner{max-width:520px;margin:0 auto;display:flex;gap:10px}
+  .btn{
+    flex:1;height:48px;border-radius:12px;border:1px solid transparent;
+    font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;
+    text-decoration:none;cursor:pointer;font-family:inherit;
+  }
+  .btn:active{opacity:.86}
+  .btn.ghost{background:#fff;color:var(--ink);border-color:#DCE2EA}
+  .btn.primary{background:var(--brand);color:#fff}
+  .hint{font-size:11px;color:var(--ink4);text-align:center;margin:8px 0 0;line-height:1.5}
+  .mask{
+    position:fixed;inset:0;z-index:50;background:rgba(14,27,44,.55);
+    display:none;align-items:flex-end;justify-content:center;
+  }
+  .mask.show{display:flex}
+  .sheet{
+    width:100%;max-width:520px;background:#fff;border-radius:16px 16px 0 0;
+    padding:20px 18px calc(18px + env(safe-area-inset-bottom));
+  }
+  .sheet h3{margin:0 0 8px;font-size:16px}
+  .sheet p{margin:0 0 14px;font-size:13px;color:var(--ink2);line-height:1.7}
+  .sheet .actions{display:flex;gap:10px}
+  .guideArrow{
+    position:absolute;right:16px;top:8px;font-size:26px;color:#fff;line-height:1;
+  }
+  .guideBox{
+    width:min(88vw,360px);margin:0 auto;margin-top:84px;position:relative;
+    color:#fff;text-align:center;
+  }
+  .guideBox .txt{font-size:15px;line-height:1.8;font-weight:600}
+  .guideBox .small{font-size:12.5px;color:rgba(255,255,255,.82);margin-top:6px;font-weight:400}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="mark">巨</div>
+  <h1>巨省芯</h1>
+  <span class="sub">芯片现货交易</span>
+</div>
+
+<div class="wrap" id="content">
+  <div class="state" id="state">正在加载商品…</div>
+</div>
+
+<div class="bar">
+  <div class="inner">
+    <button class="btn ghost" id="openBtn" type="button">打开软件</button>
+    <a class="btn primary" id="downloadBtn" href="./index.html">下载 App</a>
+  </div>
+</div>
+
+<div class="mask" id="mask">
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<script>
+(function () {
+  var API = 'https://jsx-api-342624-9-1526559272.sh.run.tcloudbase.com/api/v1';
+  var DOWNLOAD_URL = './index.html';
+  var params = new URLSearchParams(location.search);
+  var id = parseInt(params.get('id'), 10);
+  var content = document.getElementById('content');
+  var openBtn = document.getElementById('openBtn');
+  var mask = document.getElementById('mask');
+  var sheet = document.getElementById('sheet');
+  var current = null;
+
+  function esc(v) {
+    return String(v == null ? '' : v)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function isWeChat() {
+    return /MicroMessenger/i.test(navigator.userAgent || '');
+  }
+
+  function closeMask() { mask.classList.remove('show'); }
+
+  function showSheet(html) {
+    sheet.innerHTML = html;
+    mask.classList.add('show');
+  }
+
+  mask.addEventListener('click', function (e) {
+    if (e.target === mask) closeMask();
+  });
+
+  function render(d) {
+    current = d;
+    var imgs = (d.images && d.images.length ? d.images : (d.image ? [d.image] : []));
+    var title = d.mpnDisplay || d.title || d.mpn || '商品';
+    var brandPkg = [d.brandName || d.brand || '', d.package || d.pkg || '', d.city || '']
+      .filter(Boolean).join(' · ');
+    document.title = title + ' ¥' + (d.priceText || '') + ' · 巨省芯';
+
+    var gallery = imgs.length
+      ? '<div class="gallery">' + imgs.map(function (u) {
+          return '<img src="' + esc(u) + '" alt="' + esc(title) + '" loading="lazy">';
+        }).join('') + '</div>'
+      : '<div class="gallery"><div class="noimg">暂无实拍图</div></div>';
+
+    var tags = [];
+    if (d.goodsLabel) tags.push('<span class="tag ok">' + esc(d.goodsLabel) + '</span>');
+    if (d.taxText) tags.push('<span class="tag">' + esc(d.taxText) + '</span>');
+    if (d.verifyStatusText) tags.push('<span class="tag">' + esc(d.verifyStatusText) + '</span>');
+
+    var stock = d.qtyText != null ? d.qtyText : (d.qty != null ? String(d.qty) : '—');
+    var moq = d.minOrderQty != null ? String(d.minOrderQty) + ' 个' : '—';
+    var delivery = d.deliveryDays || '咨询卖家';
+
+    var shopName = d.shopName || '卖家';
+    var shopDesc = [d.city || '', d.soldCount ? '累计销售 ' + Number(d.soldCount).toLocaleString() : '']
+      .filter(Boolean).join(' · ');
+
+    content.innerHTML =
+      gallery +
+      '<div class="priceCard">' +
+        '<div class="priceRow">' +
+          '<div class="price"><small>¥</small>' + esc(String(d.priceText || '—').replace(/^[¥￥]/, '')) + '</div>' +
+          '<div class="unit">/ 个</div>' +
+        '</div>' +
+        (tags.length ? '<div class="tags">' + tags.join('') + '</div>' : '') +
+        '<div class="title">' + esc(title) + '</div>' +
+        (brandPkg ? '<div class="meta">' + esc(brandPkg) + '</div>' : '') +
+        '<div class="grid">' +
+          '<div class="cell"><div class="k">库存</div><div class="v">' + esc(stock) + ' 个</div></div>' +
+          '<div class="cell"><div class="k">起订</div><div class="v">' + esc(moq) + '</div></div>' +
+          '<div class="cell"><div class="k">发货</div><div class="v">' + esc(delivery) + '</div></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="card">' +
+        '<div class="shop">' +
+          '<div class="avatar">' + esc(shopName.slice(0, 1)) + '</div>' +
+          '<div>' +
+            '<div class="name">' + esc(shopName) +
+              (d.isCompany ? '<span class="tag">企业</span>' : '') +
+              (d.creditGrade && d.creditGrade.text ? '<span class="tag">' + esc(d.creditGrade.text) + '</span>' : '') +
+            '</div>' +
+            (shopDesc ? '<div class="desc">' + esc(shopDesc) + '</div>' : '') +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      (d.remark ? '<div class="card"><h2>商品说明</h2><div class="remark">' + esc(d.remark) + '</div></div>' : '') +
+      '<p class="hint">价格与库存以卖家实时确认为准 · 巨省芯</p>';
+  }
+
+  function renderError(msg) {
+    content.innerHTML =
+      '<div class="state">' +
+        '<div style="font-size:15px;color:#0E1B2C;font-weight:600;margin-bottom:6px;">' + esc(msg) + '</div>' +
+        '<div>可以下载巨省芯 App，搜索其他同型号商品</div>' +
+      '</div>';
+  }
+
+  function load() {
+    if (!id || isNaN(id)) {
+      renderError('缺少商品编号');
+      return;
+    }
+    fetch(API + '/supply/' + id, { headers: { 'Accept': 'application/json' } })
+      .then(function (r) { return r.json(); })
+      .then(function (json) {
+        if (!json || json.code !== 0 || !json.data) {
+          throw new Error((json && json.msg) || '商品不存在或已下架');
+        }
+        render(json.data);
+      })
+      .catch(function (err) {
+        renderError((err && err.message) || '加载失败，请稍后重试');
+      });
+  }
+
+  function goDownload() {
+    location.href = DOWNLOAD_URL;
+  }
+
+  var fallbackTimer = null;
+
+  function tryOpenApp() {
+    if (!id || isNaN(id)) {
+      goDownload();
+      return;
+    }
+    // 微信内置浏览器会拦自定义 scheme：先引导去系统浏览器打开。
+    if (isWeChat()) {
+      showSheet(
+        '<div class="guideBox" style="color:#0E1B2C;">' +
+          '<div class="sheet" style="padding:0;border-radius:0;">' +
+            '<h3>请在浏览器中打开</h3>' +
+            '<p>点击右上角「···」，选择「在浏览器打开」，再点「打开软件」即可唤起巨省芯 App。</p>' +
+            '<div class="actions"><button class="btn primary" type="button" onclick="document.getElementById(\'mask\').classList.remove(\'show\')">知道了</button></div>' +
+          '</div>' +
+        '</div>'
+      );
+      return;
+    }
+
+    var started = Date.now();
+    var hidden = false;
+    function onHide() { if (document.hidden) hidden = true; }
+    document.addEventListener('visibilitychange', onHide);
+    window.addEventListener('blur', function () { hidden = true; });
+
+    // 先试自定义 scheme：装了 App 会直接拉起并跳到该商品详情。
+    try {
+      window.location.href = 'jsx://supply/' + id;
+    } catch (e) { /* ignore */ }
+
+    clearTimeout(fallbackTimer);
+    fallbackTimer = setTimeout(function () {
+      document.removeEventListener('visibilitychange', onHide);
+      if (hidden || document.hidden || Date.now() - started < 1000) return;
+      showSheet(
+        '<h3>还没安装巨省芯？</h3>' +
+        '<p>没有检测到巨省芯 App。下载安装后打开，就能看到这个商品并直接下单。</p>' +
+        '<div class="actions">' +
+          '<button class="btn ghost" type="button" onclick="document.getElementById(\'mask\').classList.remove(\'show\')">取消</button>' +
+          '<a class="btn primary" href="' + DOWNLOAD_URL + '">下载 App</a>' +
+        '</div>'
+      );
+    }, 1500);
+  }
+
+  openBtn.addEventListener('click', tryOpenApp);
+  document.getElementById('downloadBtn').setAttribute('href', DOWNLOAD_URL);
+
+  load();
+})();
+</script>
+</body>
+</html>
