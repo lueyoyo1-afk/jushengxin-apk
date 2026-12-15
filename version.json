@@ -1,17 +1,16 @@
 {
-  "versionName": "1.6.81",
-  "versionCode": 106,
-  "md5": "1799e4f71ad91e6eb92c37bb6b938bd8",
+  "versionName": "1.6.82",
+  "versionCode": 107,
+  "md5": "f8a0476ab41ca091d61d7b31e95c4cc7",
   "size": 19535047,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.81.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.81.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.82.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.82.apk",
   "notes": [
-    "商品详情页价格下方直接写明「起订 N 个 · 按起订计 ¥XX」：单价 6.26 但起订 10，以前要加购或结算才知道要付 62.60，现在第一眼就看到起步金额。",
-    "首页「存储成品」和「存储颗粒」换成两张不同图标：一个 SSD 整机、一个裸颗粒，扫一眼能分。",
-    "结算页「机构抽检」说明改成只讲确定流程，不写费用、天数、退款比例——这些规则目前没定，写死就是替业务承诺。",
-    "商品卡右端在起订>1 时改显示「起订 N 个」：需后端同步下发该字段，待云托管更新后生效。"
+    "详情页底部改成两个并排按钮：左边「加入购物车」（描边）、右边「立即下单」（实心），各占一半。加购是采购场景的高频动作，不该只是个看不清的小图标。",
+    "点加购后这个按钮自己变成绿勾 +「已加入购物车」，一秒后复原，不用再等一闪而过的提示。",
+    "「问卖家」和「举报」从底栏挪到右上角图标区，型号标题一眼可见，底栏留给两个真正的按钮。"
   ],
-  "changelog": "详情页价格卡补起订小计：DetailScreen 价格行下按 priceValue×minOrderQty 计算，起订=1 不显示。机构抽检文案改为流程式（CheckoutScreen）。品类图标精确表补「存储成品」→cat_ssd25、「存储颗粒」→cat_nand。商品卡价格行右端在 minOrderQty>1 时由「已售」让位给「起订 N 个」；后端 serialize.offer_row() 补下发 minOrderQty（feed/搜索/店铺共用），云托管部署包已重建待上传。",
+  "changelog": "方案 A：DetailScreen.ActionBar 改为双实体按钮（加购描边 + 下单实心，各 weight 1f）；问卖家/举报移到顶栏 TopIcon（白圆底 40dp，与返回/收藏同款）；移除废弃的 ActionIcon。加购成功态沿用 justAdded 驱动按钮文案/图标/配色 1 秒。",
   "force": false,
   "publishedAt": "2026-12-15"
 }
