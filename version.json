@@ -1,16 +1,17 @@
 {
-  "versionName": "1.6.80",
-  "versionCode": 105,
-  "md5": "3e6c83bde6ab3c51352e1f13f278251b",
+  "versionName": "1.6.81",
+  "versionCode": 106,
+  "md5": "1799e4f71ad91e6eb92c37bb6b938bd8",
   "size": 19535047,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.80.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.80.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.81.apk",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.81.apk",
   "notes": [
-    "购物车数量直接按住订量放：以前加购先存 1 件，到结算页才跳成 100 件，金额看着像算错了。现在加购就是要买的数量，角标、购物车、结算页三处一致；购物车里也减不到起订量以下。",
-    "下单成功的绿勾不再占满整屏：改成一个居中的小提示框，底下页面还看得见，提示一下再去「待付款」/订单详情。购物车结算和「立即下单」两条路径都统一成这个框。",
-    "沿用 1.6.79：下单后订单页自动更新、不用下拉；底栏红点和「我的」页宫格数字同步。"
+    "商品详情页价格下方直接写明「起订 N 个 · 按起订计 ¥XX」：单价 6.26 但起订 10，以前要加购或结算才知道要付 62.60，现在第一眼就看到起步金额。",
+    "首页「存储成品」和「存储颗粒」换成两张不同图标：一个 SSD 整机、一个裸颗粒，扫一眼能分。",
+    "结算页「机构抽检」说明改成只讲确定流程，不写费用、天数、退款比例——这些规则目前没定，写死就是替业务承诺。",
+    "商品卡右端在起订>1 时改显示「起订 N 个」：需后端同步下发该字段，待云托管更新后生效。"
   ],
-  "changelog": "购物车下限抬到起订量：CartStore.add 新条目按 minOrderQty 入库、setQty 下限改起订量，CartScreen 步进器 min 传 minOrderQty；结算页 normalized 抬升保留为老数据兜底。成功提示改为居中卡片：CheckoutScreen.SuccessOverlay 重命名为 OrderSuccessBox（internal，半透明遮罩 + 260dp 白卡 + 吞点击防穿透），CheckoutScreen/CreateOrderScreen 共用；CreateOrderScreen 用 ui.done 驱动显示，delay(750) 后再 consumeDone + onDone，避免 consumeDone 改 key 取消协程导致跳转失效。第 3 件（结算页改数量是否写回购物车）经查证拼多多/淘宝/京东均为不写回，维持现状。",
+  "changelog": "详情页价格卡补起订小计：DetailScreen 价格行下按 priceValue×minOrderQty 计算，起订=1 不显示。机构抽检文案改为流程式（CheckoutScreen）。品类图标精确表补「存储成品」→cat_ssd25、「存储颗粒」→cat_nand。商品卡价格行右端在 minOrderQty>1 时由「已售」让位给「起订 N 个」；后端 serialize.offer_row() 补下发 minOrderQty（feed/搜索/店铺共用），云托管部署包已重建待上传。",
   "force": false,
   "publishedAt": "2026-12-15"
 }
