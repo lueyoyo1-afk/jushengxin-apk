@@ -1,18 +1,18 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.93.apk",
-  "md5": "1643ec5d14427b18523a0ea9596796bb",
-  "size": 19616967,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.94.apk",
+  "md5": "8ba8ffbf09f353268c1d1b4f05599354",
+  "size": 19633351,
   "publishedAt": "2026-12-15",
   "notes": [
-    "订单详情页（买家）按拼多多重排：状态 → 物流 → 收货信息 → 商品 → 次要操作 → 订单信息 → 订单动态。",
-    "顶部改浅底白卡，去掉大块深墨卡；订单号移到订单信息卡并支持复制。",
-    "物流信息置顶：最新轨迹 + 快递单号，点整卡进物流详情。",
-    "买家不再看到卖家/运维动作（登记履约异常、进入售后中心等）；底部固定操作条：取消订单/立即支付、查看物流/确认收货、申请退款/催发货。",
-    "卖家视角保持原有操作区不变。"
+    "订单详情页版式收口：顶部状态头改贴顶通栏淡墨渐变，去掉圆角与左右边距。",
+    "收货信息、商品、合计、次要操作合并进一张大卡；地址可改时整行可点带右尖括号。",
+    "物流卡压成两行（最新轨迹 + 时间 / 快递信息 + 查看物流），不再重复单号。",
+    "次要操作从悬浮胶囊改为大卡底部右侧小描边按钮行；底部操作条加 1px 分隔线。",
+    "订单动态里的 auto_confirm 等原始英文标识转为中文（系统自动接单）。"
   ],
-  "versionCode": 118,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.93.apk",
+  "versionCode": 119,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.94.apk",
   "force": false,
-  "versionName": "1.6.93",
-  "changelog": "订单详情页按拼多多结构改版（买家视角），底部固定操作条，物流卡置顶。"
+  "versionName": "1.6.94",
+  "changelog": "订单详情页版式收口：通栏状态头、地址+商品合并大卡、物流条两行、按钮行贴底。"
 }
