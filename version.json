@@ -1,16 +1,17 @@
-{
-  "versionName": "1.6.82",
-  "versionCode": 107,
-  "md5": "f8a0476ab41ca091d61d7b31e95c4cc7",
-  "size": 19535047,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.82.apk",
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.82.apk",
-  "notes": [
-    "详情页底部改成两个并排按钮：左边「加入购物车」（描边）、右边「立即下单」（实心），各占一半。加购是采购场景的高频动作，不该只是个看不清的小图标。",
-    "点加购后这个按钮自己变成绿勾 +「已加入购物车」，一秒后复原，不用再等一闪而过的提示。",
-    "「问卖家」和「举报」从底栏挪到右上角图标区，型号标题一眼可见，底栏留给两个真正的按钮。"
-  ],
-  "changelog": "方案 A：DetailScreen.ActionBar 改为双实体按钮（加购描边 + 下单实心，各 weight 1f）；问卖家/举报移到顶栏 TopIcon（白圆底 40dp，与返回/收藏同款）；移除废弃的 ActionIcon。加购成功态沿用 justAdded 驱动按钮文案/图标/配色 1 秒。",
-  "force": false,
-  "publishedAt": "2026-12-15"
+﻿{
+    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.83.apk",
+    "md5":  "9d032c587f9febd37045f49a83074ceb",
+    "size":  27821137,
+    "publishedAt":  "2026-12-15",
+    "notes":  [
+                  "订单会话改为按订单展示，列表和聊天页都能看到订单号、金额和状态；从订单详情发起会话自动关联订单。",
+                  "聊天页点头像和顶栏均可直达对方主页；自己的头像进公开个人主页，不再误进「我的」设置页。",
+                  "订单列表和详情页新增「申请退款」；待发货订单卖家 24 小时未确认，系统自动原路退款，无需平台介入。",
+                  "模拟器改为 Windows 定时任务每 2 分钟看护，掉线自动拉起并保持在线。"
+              ],
+    "versionCode":  108,
+    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.83.apk",
+    "force":  false,
+    "versionName":  "1.6.83",
+    "changelog":  "后端 im_session 新增 order_id 并随包提供 upgrade-2026-12-15-order-session.sql；会话列表/详情下发订单摘要与 viewer 身份；退款自动同意缩到 24 小时且定时任务 5 分钟扫描一次。"
 }
