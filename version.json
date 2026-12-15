@@ -1,16 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.91.apk",
-  "md5": "d081367fc2c245d58aec1b7f1f694837",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.92.apk",
+  "md5": "ded8f17b7d991ccc114b14dbfb8fd6a0",
   "size": 19600583,
   "publishedAt": "2026-12-15",
   "notes": [
-    "「更多」不再是半屏弹层：改成贴着按钮的小气泡菜单，带小三角、只占几行高度，点空白处或返回键就收起。",
-    "「查看物流」改成独立整页「物流详情」：状态卡 + 物流轨迹时间线，底部固定「联系卖家 / 确认收货」，不再是从底部顶上来的一半。",
-    "确认收货仍先二次确认，签收后列表和物流页同步刷新。"
+    "「更多」气泡移到按钮下方，不再盖住当前订单。",
+    "气泡整体缩小：宽 128dp、每项 34dp、图标和文字都收小一号。"
   ],
-  "versionCode": 116,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.91.apk",
+  "versionCode": 117,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.92.apk",
   "force": false,
-  "versionName": "1.6.91",
-  "changelog": "「更多」改按钮锚定小气泡；「查看物流」改独立整页物流详情。"
+  "versionName": "1.6.92",
+  "changelog": "「更多」气泡改到按钮下方并缩小。"
 }
