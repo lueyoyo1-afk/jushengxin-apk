@@ -1,15 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.88.apk",
-  "md5": "d11d08fd99bf8239e1bc95b615e05693",
-  "size": 27837521,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.89.apk",
+  "md5": "c7ca839a4ff1bb12d35812b05b482c04",
+  "size": 19584199,
   "publishedAt": "2026-12-15",
   "notes": [
-    "订单按钮按阶段区分：待付款可取消订单、待发货可申请退款和催发货、已发货/已签收改为申请售后，不再一刀切显示申请退款。",
-    "服务端同步收紧仅退款到未发货，已发货订单走登记异常与退货回寄，不再动用平台介入。"
+    "订单页按拼多多口径重排：顶部改为文字下划线标签，卡片重排为「店铺+进店 / 状态文字 / 72dp 图 / 规格×数量 / 价格」；订单编号移出列表。",
+    "按钮主次修正：只有去付款是深墨实心，其余主操作用深墨描边、次操作用浅灰描边；待收货新增「查看物流」，确认收货前增加二次确认。",
+    "新增待付款倒计时、自动确认收货天数、物流轨迹摘要；「更多」面板收拢修改地址/申请售后/联系卖家；列表支持上拉加载更多。",
+    "催发货去掉 24 小时门槛（需配合新版服务端）：待发货即可催；服务端列表新增最新物流摘要与改地址判据。"
   ],
-  "versionCode": 113,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.88.apk",
+  "versionCode": 114,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.89.apk",
   "force": false,
-  "versionName": "1.6.88",
-  "changelog": "canApplyRefund 收紧到货未发出（fs=NONE/WAIT_SHIP），写入接口同步拦截；新增 canUrge/canAfterSale 服务端判据，列表卡与详情页按阶段渲染。"
+  "versionName": "1.6.89",
+  "changelog": "订单页拼多多口径改版：文字下划线标签、卡片信息层级重排、按钮主次与查看物流/更多面板/确认收货二次确认、倒计时与物流摘要、上拉加载更多；服务端 canUrge 去 24h 门槛、列表补 latestTraceText/canEditReceiver、待签收文案改待收货。"
 }
