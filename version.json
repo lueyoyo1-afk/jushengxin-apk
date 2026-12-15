@@ -1,15 +1,14 @@
 {
-    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.86.apk",
-    "md5":  "6842d6aa04b683ddc6e41a9b4d2f06da",
-    "size":  28547206,
-    "publishedAt":  "2026-12-15",
-    "notes":  [
-                  "更新包下载改为端上自绘进度卡：真实百分比、已下载量/总量、取消按钮，不再依赖通知栏权限。",
-                  "修复装完新版后重复跳转安装页：严格匹配下载 ID + APK 幂等标记 + 版本兜底 + 完成广播兜底。"
-              ],
-    "versionCode":  111,
-    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.86.apk",
-    "force":  false,
-    "versionName":  "1.6.86",
-    "changelog":  "下载进度每 250ms 轮询系统下载器真实字节数；安装以 APK 路径 token 幂等，广播与轮询双路径也只拉起一次安装器。"
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.87.apk",
+  "md5": "e4cf1c4160c89c29091514aa443733a2",
+  "size": 28547469,
+  "publishedAt": "2026-12-15",
+  "notes": [
+    "修复应用内检查更新误报「检查失败」：线上清单带 UTF-8 BOM 导致解析失败，端上已兼容并去除线上 BOM。"
+  ],
+  "versionCode": 112,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.87.apk",
+  "force": false,
+  "versionName": "1.6.87",
+  "changelog": "更新清单解析前剥离 UTF-8 BOM；站点清单改为无 BOM 编码发布，避免再次误报网络失败。"
 }
