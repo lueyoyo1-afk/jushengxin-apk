@@ -1,6 +1,6 @@
 ﻿{
-    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.83.apk",
-    "md5":  "9d032c587f9febd37045f49a83074ceb",
+    "url":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.84.apk",
+    "md5":  "9d1789407f1107947b6d4822b87d420f",
     "size":  27821137,
     "publishedAt":  "2026-12-15",
     "notes":  [
@@ -9,9 +9,9 @@
                   "订单列表和详情页新增「申请退款」；待发货订单卖家 24 小时未确认，系统自动原路退款，无需平台介入。",
                   "模拟器改为 Windows 定时任务每 2 分钟看护，掉线自动拉起并保持在线。"
               ],
-    "versionCode":  108,
-    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.83.apk",
+    "versionCode":  109,
+    "apkUrl":  "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.84.apk",
     "force":  false,
-    "versionName":  "1.6.83",
-    "changelog":  "后端 im_session 新增 order_id 并随包提供 upgrade-2026-12-15-order-session.sql；会话列表/详情下发订单摘要与 viewer 身份；退款自动同意缩到 24 小时且定时任务 5 分钟扫描一次。"
+    "versionName":  "1.6.84",
+    "changelog":  "1.6.84 补上 selfUserId 的 /user/profile 兜底：即使云后端未升级，自己的头像也能进公开个人主页。后端请上传本次重建的云托管部署包。"
 }
