@@ -1,15 +1,18 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.92.apk",
-  "md5": "ded8f17b7d991ccc114b14dbfb8fd6a0",
-  "size": 19600583,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.93.apk",
+  "md5": "1643ec5d14427b18523a0ea9596796bb",
+  "size": 19616967,
   "publishedAt": "2026-12-15",
   "notes": [
-    "「更多」气泡移到按钮下方，不再盖住当前订单。",
-    "气泡整体缩小：宽 128dp、每项 34dp、图标和文字都收小一号。"
+    "订单详情页（买家）按拼多多重排：状态 → 物流 → 收货信息 → 商品 → 次要操作 → 订单信息 → 订单动态。",
+    "顶部改浅底白卡，去掉大块深墨卡；订单号移到订单信息卡并支持复制。",
+    "物流信息置顶：最新轨迹 + 快递单号，点整卡进物流详情。",
+    "买家不再看到卖家/运维动作（登记履约异常、进入售后中心等）；底部固定操作条：取消订单/立即支付、查看物流/确认收货、申请退款/催发货。",
+    "卖家视角保持原有操作区不变。"
   ],
-  "versionCode": 117,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.92.apk",
+  "versionCode": 118,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.93.apk",
   "force": false,
-  "versionName": "1.6.92",
-  "changelog": "「更多」气泡改到按钮下方并缩小。"
+  "versionName": "1.6.93",
+  "changelog": "订单详情页按拼多多结构改版（买家视角），底部固定操作条，物流卡置顶。"
 }
