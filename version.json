@@ -1,17 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.04.apk",
-  "md5": "5d4d9856e2b3cf9cf84d4bab7c33c867",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.05.apk",
+  "md5": "e83314b128f824b5a4f1418bdc2de7d0",
   "size": 65775500,
   "publishedAt": "2026-12-16",
   "notes": [
-    "售后申请全流程上线：申请售后支持退货退款、仅退款、换货、补寄，表单原因与字数上限由服务端下发，最多 6 张凭证，提交后进入售后中心看进度。",
-    "物流轨迹上地图：接入腾讯位置服务底图，节点地址由服务端地理编码，绿色轨迹线与起终点标记自动适配到白卡上方可见区域；取件码、驿站、快递员拨打、运单号复制都在底部白卡。",
-    "商家处理售后：按状态提供同意、拒绝、登记退回运单、确认收到退货、登记换货或补寄发出。",
-    "地图引擎懒加载，冷启动不再被拖慢。"
+    "卖家端售后闭环：工作台「售后待处理」与「我卖出的-售后」都能看到退货退款/换货/补寄新单，卡片与订单详情新增「处理售后」，一键直达售后中心同意、拒绝、确认收到退货、登记换出或补发。",
+    "修复售后中心登记退回/换出/补发运单时快递公司列表空白的问题。",
+    "修复卖家从待办或列表处理完售后返回后，售后页状态与工作台待办计数不刷新的问题。"
   ],
-  "versionCode": 129,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.04.apk",
+  "versionCode": 130,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.05.apk",
   "force": false,
-  "versionName": "1.7.04",
-  "changelog": "售后申请全流程（退货退款/仅退款/换货/补寄）+ 物流轨迹地图 + 商家处理售后按钮 + 地图引擎懒加载。"
+  "versionName": "1.7.05",
+  "changelog": "卖家端售后入口接通（工作台/列表/详情）+ 售后登记快递公司列表修复 + 售后页与工作台返回自动刷新。"
 }
