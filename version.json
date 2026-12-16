@@ -1,16 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.05.apk",
-  "md5": "e83314b128f824b5a4f1418bdc2de7d0",
-  "size": 65775500,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.06.apk",
+  "md5": "787190e42f805f9540520387acc8b677",
+  "size": 65791884,
   "publishedAt": "2026-12-16",
   "notes": [
-    "卖家端售后闭环：工作台「售后待处理」与「我卖出的-售后」都能看到退货退款/换货/补寄新单，卡片与订单详情新增「处理售后」，一键直达售后中心同意、拒绝、确认收到退货、登记换出或补发。",
-    "修复售后中心登记退回/换出/补发运单时快递公司列表空白的问题。",
-    "修复卖家从待办或列表处理完售后返回后，售后页状态与工作台待办计数不刷新的问题。"
+    "物流地图真正有轨迹了：发货节点自动带卖家发货地、签收节点自动带收货地址并解析坐标，正常订单打开物流详情就能看到起点、终点与轨迹线；上线前已发货/已签收的老订单读到时自动补坐标。",
+    "物流详情页新增「登记节点」：买卖双方发货后都能登记派送、驿站、取件码、快递员与节点地址，填了地址地图立即多一个点，底部白卡显示取件码、驿站与一键拨号。",
+    "修复地图视野错位：等底图加载完成后再定视野，轨迹不再被顶到左上角、终点标记不再被状态栏裁切。"
   ],
-  "versionCode": 130,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.05.apk",
+  "versionCode": 131,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.06.apk",
   "force": false,
-  "versionName": "1.7.05",
-  "changelog": "卖家端售后入口接通（工作台/列表/详情）+ 售后登记快递公司列表修复 + 售后页与工作台返回自动刷新。"
+  "versionName": "1.7.06",
+  "changelog": "物流地图自动起终点坐标（发货地/收货地址）+ 老订单读时补坐标 + 物流页「登记节点」入口 + 地图视野错位修复。"
 }
