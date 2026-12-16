@@ -1,15 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.99.apk",
-  "md5": "05f31804445f0c32fc63844e74532498",
-  "size": 19846343,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.00.apk",
+  "md5": "44c1c8fde1f722e9860da91057a384bc",
+  "size": 19862727,
   "publishedAt": "2026-12-16",
   "notes": [
-    "商品分享面板新增「生成商品海报图」：深墨风格竖版海报，含商品实拍图、型号、价格、规格、店铺与二维码。",
-    "海报可一键保存到相册或经系统分享给好友；二维码指向分享落地页，好友扫码即可查看商品并选择打开 App / 下载 App。"
+    "我的页新增加载骨架屏，首屏不再空白闪烁。",
+    "订单卡「评价」直达独立评价页（对齐拼多多：入口前置、一次到达），不再绕经售后中心。",
+    "售后中心按拼多多信息架构重排：可执行操作前置，打开即见「评价本单」等高频动作。",
+    "分享面板重构：点分享即生成商品海报，只保留分享链接/分享图片/保存图片；海报视觉升级。"
   ],
-  "versionCode": 124,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.99.apk",
+  "versionCode": 125,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.00.apk",
   "force": false,
-  "versionName": "1.6.99",
-  "changelog": "新增商品分享海报（实拍图+价格+二维码），支持保存相册与系统分享。"
+  "versionName": "1.7.00",
+  "changelog": "我的页骨架屏、评价直达、售后中心重排、分享海报精简与视觉升级。"
 }
