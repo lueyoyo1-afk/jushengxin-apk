@@ -1,16 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.98.apk",
-  "md5": "81daa7f5fa052d6d0b34b40fc20a1a23",
-  "size": 19633351,
-  "publishedAt": "2026-12-15",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.99.apk",
+  "md5": "05f31804445f0c32fc63844e74532498",
+  "size": 19846343,
+  "publishedAt": "2026-12-16",
   "notes": [
-    "商品详情顶栏重做：去掉三个白色圆形按钮和看不出用途的「···」，只留返回、标题、分享、收藏。",
-    "「联系卖家」回到店铺卡里的带字按钮；「举报该商品」移到底部明文入口。",
-    "新增商品分享面板（预览 + 复制链接 + 系统分享）和分享落地页：好友打开能看到商品，底部选择「打开软件」或「下载 App」，打开软件支持 jsx://supply/{id} 深链直落详情页。"
+    "商品分享面板新增「生成商品海报图」：深墨风格竖版海报，含商品实拍图、型号、价格、规格、店铺与二维码。",
+    "海报可一键保存到相册或经系统分享给好友；二维码指向分享落地页，好友扫码即可查看商品并选择打开 App / 下载 App。"
   ],
-  "versionCode": 123,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.98.apk",
+  "versionCode": 124,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.6.99.apk",
   "force": false,
-  "versionName": "1.6.98",
-  "changelog": "详情顶栏重做、商品分享落地页与打开 App 深链。"
+  "versionName": "1.6.99",
+  "changelog": "新增商品分享海报（实拍图+价格+二维码），支持保存相册与系统分享。"
 }
