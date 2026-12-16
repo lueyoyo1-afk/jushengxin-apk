@@ -1,17 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.00.apk",
-  "md5": "44c1c8fde1f722e9860da91057a384bc",
-  "size": 19862727,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.01.apk",
+  "md5": "74028a3a6191e9afea7c8840535be33d",
+  "size": 19895495,
   "publishedAt": "2026-12-16",
   "notes": [
-    "我的页新增加载骨架屏，首屏不再空白闪烁。",
-    "订单卡「评价」直达独立评价页（对齐拼多多：入口前置、一次到达），不再绕经售后中心。",
-    "售后中心按拼多多信息架构重排：可执行操作前置，打开即见「评价本单」等高频动作。",
-    "分享面板重构：点分享即生成商品海报，只保留分享链接/分享图片/保存图片；海报视觉升级。"
+    "修复「申请售后」与「评价」都跳到评价页：申请售后现在正确进入售后中心。",
+    "评价页重做：五星支持点击或按住左右滑动打分，带轻震动反馈；评价内容整块全宽输入，点哪都能打字，字数实时可见。",
+    "售后中心按拼多多式版式大改：顶部商品摘要、列表式待办入口，退款 / 退货 / 物流时间线 / 订单互评分区清晰。",
+    "分享海报全新设计：深墨展台配金色角标观察窗与纸白二维码票根，型号与价格层次更清楚。"
   ],
-  "versionCode": 125,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.00.apk",
+  "versionCode": 126,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.01.apk",
   "force": false,
-  "versionName": "1.7.00",
-  "changelog": "我的页骨架屏、评价直达、售后中心重排、分享海报精简与视觉升级。"
+  "versionName": "1.7.01",
+  "changelog": "修复申请售后误跳评价页；评价页滑动打星与全宽输入区；售后中心重做；分享海报全新设计。"
 }
