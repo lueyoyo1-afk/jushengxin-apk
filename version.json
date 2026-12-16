@@ -1,17 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.01.apk",
-  "md5": "74028a3a6191e9afea7c8840535be33d",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.02.apk",
+  "md5": "3f01ec8654fff2205c5f80f945396512",
   "size": 19895495,
   "publishedAt": "2026-12-16",
   "notes": [
-    "修复「申请售后」与「评价」都跳到评价页：申请售后现在正确进入售后中心。",
-    "评价页重做：五星支持点击或按住左右滑动打分，带轻震动反馈；评价内容整块全宽输入，点哪都能打字，字数实时可见。",
-    "售后中心按拼多多式版式大改：顶部商品摘要、列表式待办入口，退款 / 退货 / 物流时间线 / 订单互评分区清晰。",
-    "分享海报全新设计：深墨展台配金色角标观察窗与纸白二维码票根，型号与价格层次更清楚。"
+    "分享海报换成一整张浅色纸面海报：白瓷浅底 + 深墨字 + 暖金点缀，顶部使用官方 jsxmt 字标品牌条，不再用深色底和自绘图标；实拍、型号、到手价、库存、店铺与二维码票根层次清楚。",
+    "售后中心按拼多多售后详情版式重做：顶部横向进度步骤条 + 大号状态标题 + 倒计时说明，主操作按钮紧贴状态区。",
+    "退款、退货物流、退货地址合并为键值明细（地址支持一键复制），去掉一张张空的「未申请」卡片；物流改真时间线，评价入口并入订单互评区。",
+    "整页白底区块 + 8dp 灰带分隔，替代圆角浮卡堆叠，更接近拼多多售后页。"
   ],
-  "versionCode": 126,
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.01.apk",
+  "versionCode": 127,
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.02.apk",
   "force": false,
-  "versionName": "1.7.01",
-  "changelog": "修复申请售后误跳评价页；评价页滑动打星与全宽输入区；售后中心重做；分享海报全新设计。"
+  "versionName": "1.7.02",
+  "changelog": "分享海报浅色重做并启用官方 jsxmt 字标；售后中心改成拼多多售后详情页版式。"
 }
