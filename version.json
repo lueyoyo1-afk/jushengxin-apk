@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.14.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.14.apk",
-  "md5": "1c96368797939d5561b7b2e99cb9e08b",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.15.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.15.apk",
+  "md5": "91986ced662fe923593b9784d71e5990",
   "size": 44661937,
   "publishedAt": "2026-12-18",
-  "versionCode": 139,
-  "versionName": "1.7.14",
+  "versionCode": 140,
+  "versionName": "1.7.15",
   "force": false,
-  "changelog": "钱包视角按端隔离：买家端「我的钱包」只展示买家账单与退款；卖家端工作台新增「货款钱包」（待结算/已结算/退款）入口，钱包页内不再出现买家/卖家切换；工作台新增「店铺申诉」快捷入口",
+  "changelog": "修复从卖家工作台打开「货款钱包」仍显示买家账单的问题（按视角隔离钱包数据，买家端与卖家端互不串）",
   "notes": [
-    "钱包视角按端隔离：买家端「我的钱包」只展示买家账单与退款；卖家端工作台新增「货款钱包」（待结算/已结算/退款）入口，钱包页内不再出现买家/卖家切换；工作台新增「店铺申诉」快捷入口"
+    "修复从卖家工作台打开「货款钱包」仍显示买家账单的问题（按视角隔离钱包数据，买家端与卖家端互不串）"
   ]
 }
