@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.13.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.13.apk",
-  "md5": "ffe1fe5429fedef0a81710b08d4bad25",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.14.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.14.apk",
+  "md5": "1c96368797939d5561b7b2e99cb9e08b",
   "size": 44661937,
   "publishedAt": "2026-12-18",
-  "versionCode": 138,
-  "versionName": "1.7.13",
+  "versionCode": 139,
+  "versionName": "1.7.14",
   "force": false,
-  "changelog": "新增「我的钱包」：买家账单/退款、卖家货款视图（只读，不含余额）；修复结算页单价重复 ¥；修复设置页加载中误显未登录",
+  "changelog": "钱包视角按端隔离：买家端「我的钱包」只展示买家账单与退款；卖家端工作台新增「货款钱包」（待结算/已结算/退款）入口，钱包页内不再出现买家/卖家切换；工作台新增「店铺申诉」快捷入口",
   "notes": [
-    "新增「我的钱包」：买家账单/退款、卖家货款视图（只读，不含余额）；修复结算页单价重复 ¥；修复设置页加载中误显未登录"
+    "钱包视角按端隔离：买家端「我的钱包」只展示买家账单与退款；卖家端工作台新增「货款钱包」（待结算/已结算/退款）入口，钱包页内不再出现买家/卖家切换；工作台新增「店铺申诉」快捷入口"
   ]
 }
