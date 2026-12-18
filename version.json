@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.15.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.15.apk",
-  "md5": "91986ced662fe923593b9784d71e5990",
-  "size": 44661937,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.18.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.18.apk",
+  "md5": "de6145e471c8d0f6638b71f81d4c3c9b",
+  "size": 44678321,
   "publishedAt": "2026-12-18",
-  "versionCode": 140,
-  "versionName": "1.7.15",
+  "versionCode": 143,
+  "versionName": "1.7.18",
   "force": false,
-  "changelog": "修复从卖家工作台打开「货款钱包」仍显示买家账单的问题（按视角隔离钱包数据，买家端与卖家端互不串）",
+  "changelog": "新增收银台：付款前选择支付方式（微信支付可用；支付宝、银行卡先展示，待开通不可选，点击有就地提示）；修复收银台金额重复显示 ¥ 符号",
   "notes": [
-    "修复从卖家工作台打开「货款钱包」仍显示买家账单的问题（按视角隔离钱包数据，买家端与卖家端互不串）"
+    "新增收银台：付款前选择支付方式（微信支付可用；支付宝、银行卡先展示，待开通不可选，点击有就地提示）；修复收银台金额重复显示 ¥ 符号"
   ]
 }
