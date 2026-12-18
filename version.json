@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.23.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.23.apk",
-  "md5": "ee9364b8acfff420f8ea878da428d0ce",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.24.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.24.apk",
+  "md5": "a2a2deecab6ac50f82a9012bce6895f9",
   "size": 44727473,
   "publishedAt": "2026-12-18",
-  "versionCode": 148,
-  "versionName": "1.7.23",
+  "versionCode": 149,
+  "versionName": "1.7.24",
   "force": false,
-  "changelog": "我的/设置页一屏收高、钱包入口去副文案、提现页改拼多多余额提现样式",
+  "changelog": "提现页已绑卡点击进入我的银行卡查看/更换页；更换流程文案与预留手机号掩码回显",
   "notes": [
-    "我的/设置页一屏收高、钱包入口去副文案、提现页改拼多多余额提现样式"
+    "提现页已绑卡点击进入我的银行卡查看/更换页；更换流程文案与预留手机号掩码回显"
   ]
 }
