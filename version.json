@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.18.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.18.apk",
-  "md5": "de6145e471c8d0f6638b71f81d4c3c9b",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.19.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.19.apk",
+  "md5": "ee23c49ab17e0dcc9a9a4197bf222bd9",
   "size": 44678321,
   "publishedAt": "2026-12-18",
-  "versionCode": 143,
-  "versionName": "1.7.18",
+  "versionCode": 144,
+  "versionName": "1.7.19",
   "force": false,
-  "changelog": "新增收银台：付款前选择支付方式（微信支付可用；支付宝、银行卡先展示，待开通不可选，点击有就地提示）；修复收银台金额重复显示 ¥ 符号",
+  "changelog": "我的钱包、货款钱包改版：新增余额卡片与充值、提现入口（当前为规划功能，点击提示即将开放；买家看账户余额与账单，卖家看可提现余额与货款流水）",
   "notes": [
-    "新增收银台：付款前选择支付方式（微信支付可用；支付宝、银行卡先展示，待开通不可选，点击有就地提示）；修复收银台金额重复显示 ¥ 符号"
+    "我的钱包、货款钱包改版：新增余额卡片与充值、提现入口（当前为规划功能，点击提示即将开放；买家看账户余额与账单，卖家看可提现余额与货款流水）"
   ]
 }
