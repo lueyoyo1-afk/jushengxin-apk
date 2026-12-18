@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.22.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.22.apk",
-  "md5": "93e9063576c0896cb931503e8ec77120",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.23.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.23.apk",
+  "md5": "ee9364b8acfff420f8ea878da428d0ce",
   "size": 44727473,
   "publishedAt": "2026-12-18",
-  "versionCode": 147,
-  "versionName": "1.7.22",
+  "versionCode": 148,
+  "versionName": "1.7.23",
   "force": false,
-  "changelog": "演示账号改为每台设备独立：不同手机、卸载重装后各自一个演示账号，不再共用同一个账号；已装旧版覆盖升级后首次启动会自动切换到本机账号",
+  "changelog": "我的/设置页一屏收高、钱包入口去副文案、提现页改拼多多余额提现样式",
   "notes": [
-    "演示账号改为每台设备独立：不同手机、卸载重装后各自一个演示账号，不再共用同一个账号；已装旧版覆盖升级后首次启动会自动切换到本机账号"
+    "我的/设置页一屏收高、钱包入口去副文案、提现页改拼多多余额提现样式"
   ]
 }
