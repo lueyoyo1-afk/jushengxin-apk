@@ -1,17 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.11.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.11.apk",
-  "md5": "0a151a336dfc00e729547cfa811c816a",
-  "size": 72404957,
-  "publishedAt": "2026-12-17",
-  "versionCode": 136,
-  "versionName": "1.7.11",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.12.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.12.apk",
+  "md5": "4e06c438a51207b519c294430414c819",
+  "size": 44629169,
+  "publishedAt": "2026-12-18",
+  "versionCode": 137,
+  "versionName": "1.7.12",
   "force": false,
-  "changelog": "演示阶段锁定手机号登录功能：入口保留，获取验证码与登录/注册置灰不可点；微信一键登录及其他功能不变。",
+  "changelog": "安装包瘦身：只保留 arm64-v8a（64 位）与 armeabi-v7a（32 位）两种手机架构，包体 69.1MB → 42.6MB；功能与界面无改动。",
   "notes": [
-    "手机号登录演示阶段锁定：登录页保留「手机号登录」入口，可进入查看手机号 / 验证码表单，但「获取验证码」与「登录 / 注册」按钮置灰不可点。",
-    "手机号模式内提示「演示阶段暂未开放手机号登录，请使用微信登录」，不会发短信、不会创建账号。",
-    "微信一键登录、引导页、启动页、图标及其他功能均未改动。",
-    "服务端同步关闭手机号登录接口（需上传最新云托管部署包生效）。"
+    "APK 瘦身：去掉 armeabi（ARMv5，2012 年前机型）、x86、x86_64（仅模拟器/少数 x86 平板）三套无用 native 架构。",
+    "保留 arm64-v8a 与 armeabi-v7a：主流 64 位手机和 32 位老机/低端机均可正常安装使用。",
+    "安装包 69.1MB → 42.6MB（减少约 38%），下载与安装更快；功能、界面、签名均无改动，可直接覆盖安装。"
   ]
 }
