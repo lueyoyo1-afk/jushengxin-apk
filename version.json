@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.21.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.21.apk",
-  "md5": "de4bdc21c341cc12b8694e40662da6af",
-  "size": 44711089,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.22.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.22.apk",
+  "md5": "93e9063576c0896cb931503e8ec77120",
+  "size": 44727473,
   "publishedAt": "2026-12-18",
-  "versionCode": 146,
-  "versionName": "1.7.21",
+  "versionCode": 147,
+  "versionName": "1.7.22",
   "force": false,
-  "changelog": "钱包充值页、提现页重做：充值以大号金额输入为主（自己输入金额，常用金额收为轻量小按钮），支付方式配品牌图标；提现页新增到账银行卡与「添加银行卡」入口（新增加银行卡页：持卡人、卡号四位分组、选择银行、预留手机号），添加后提现页展示到账卡",
+  "changelog": "演示账号改为每台设备独立：不同手机、卸载重装后各自一个演示账号，不再共用同一个账号；已装旧版覆盖升级后首次启动会自动切换到本机账号",
   "notes": [
-    "钱包充值页、提现页重做：充值以大号金额输入为主（自己输入金额，常用金额收为轻量小按钮），支付方式配品牌图标；提现页新增到账银行卡与「添加银行卡」入口（新增加银行卡页：持卡人、卡号四位分组、选择银行、预留手机号），添加后提现页展示到账卡"
+    "演示账号改为每台设备独立：不同手机、卸载重装后各自一个演示账号，不再共用同一个账号；已装旧版覆盖升级后首次启动会自动切换到本机账号"
   ]
 }
