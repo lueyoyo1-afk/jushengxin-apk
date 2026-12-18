@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.20.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.20.apk",
-  "md5": "82cd44c13fcabaf876af051ab1280a47",
-  "size": 44694705,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.21.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.21.apk",
+  "md5": "de4bdc21c341cc12b8694e40662da6af",
+  "size": 44711089,
   "publishedAt": "2026-12-18",
-  "versionCode": 145,
-  "versionName": "1.7.20",
+  "versionCode": 146,
+  "versionName": "1.7.21",
   "force": false,
-  "changelog": "钱包界面去掉「规划/即将开放」提示文案，新增充值页与提现页（快捷金额、支付方式/到账方式，支付通道接入中）；底部导航改为通栏平铺并补上中文标签（首页/求购/消息/购物车/我的，卖家端：工作台/商品/消息/店铺），保留原有滑动动效",
+  "changelog": "钱包充值页、提现页重做：充值以大号金额输入为主（自己输入金额，常用金额收为轻量小按钮），支付方式配品牌图标；提现页新增到账银行卡与「添加银行卡」入口（新增加银行卡页：持卡人、卡号四位分组、选择银行、预留手机号），添加后提现页展示到账卡",
   "notes": [
-    "钱包界面去掉「规划/即将开放」提示文案，新增充值页与提现页（快捷金额、支付方式/到账方式，支付通道接入中）；底部导航改为通栏平铺并补上中文标签（首页/求购/消息/购物车/我的，卖家端：工作台/商品/消息/店铺），保留原有滑动动效"
+    "钱包充值页、提现页重做：充值以大号金额输入为主（自己输入金额，常用金额收为轻量小按钮），支付方式配品牌图标；提现页新增到账银行卡与「添加银行卡」入口（新增加银行卡页：持卡人、卡号四位分组、选择银行、预留手机号），添加后提现页展示到账卡"
   ]
 }
