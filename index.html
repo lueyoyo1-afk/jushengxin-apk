@@ -60,12 +60,12 @@
 
   <div class="card">
     <div class="ver">
-      <b>v1.7.28</b>
+      <b>v1.7.29</b>
       <span class="tag">安卓安装包</span>
     </div>
     <div class="meta">42.8 MB · 2026-12-19</div>
-    <div class="meta">MD5 812eb34992dc30c185aca2d322365fde</div>
-    <a class="btn" href="./jushengxin-v1.7.28.apk" download>下载安装包</a>
+    <div class="meta">MD5 92b492c27759fe7b4a4f8a80ba5c5f7c</div>
+    <a class="btn" href="./jushengxin-v1.7.29.apk" download>下载安装包</a>
     <div class="note">
       可直接<b>覆盖安装</b>旧版本，包名与签名未变，不需要先卸载。<br>
       首次安装时系统会提示「未知来源应用」，选择允许即可。
@@ -88,7 +88,16 @@
   <h2>本次更新</h2>
   <div class="card">
     <ul>
-      <li>未读角标与消息页轮询大幅降频：角标 3 分钟一轮（原 20 秒），消息页停留时 60 秒（原 20 秒）</li>
+      <li>登录页顶部图片在两个入口都改成柔和白渐变过渡，不再出现硬边</li>
+      <li>登录请求超时由 15 秒放宽到 30 秒，并保留自动重试，减少云端冷启动时首次登录失败</li>
+      <li>登录中按钮文案按实际通道显示「登录中…」</li>
+    </ul>
+  </div>
+
+  <h2>1.7.28</h2>
+  <div class="card">
+    <ul>
+<li>未读角标与消息页轮询大幅降频：角标 3 分钟一轮（原 20 秒），消息页停留时 60 秒（原 20 秒）</li>
       <li>App 退到后台自动暂停全部轮询与聊天拉取，回到前台立刻补拉；原来的空闲心跳会一直叫醒云托管实例、白耗核时</li>
       <li>聊天页长连接在线时兜底校准 15 秒改为 60 秒，长连接断开重连期间 3 秒改为 8 秒</li>
     </ul>
