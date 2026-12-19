@@ -1,17 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.27.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.27.apk",
-  "md5": "b027980edcf216e86bd48e45bc714c72",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.28.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.28.apk",
+  "md5": "812eb34992dc30c185aca2d322365fde",
   "size": 44842161,
   "publishedAt": "2026-12-19",
-  "versionCode": 152,
-  "versionName": "1.7.27",
+  "versionCode": 153,
+  "versionName": "1.7.28",
   "force": false,
-  "changelog": "订单卡与系统消息卡片新增快捷按钮：按订单状态显示去支付、去发货、确认收货、查看物流、申请/处理售后、评价等",
+  "changelog": "未读角标与消息页轮询大幅降频：角标 3 分钟一轮（原 20 秒），消息页停留时 60 秒（原 20 秒）",
   "notes": [
-    "订单卡与系统消息卡片新增快捷按钮：按订单状态显示去支付、去发货、确认收货、查看物流、申请/处理售后、评价等",
-    "聊天页右上角「···」支持举报会话与加入黑名单；拉黑后双方无法发送消息，随时可解除",
-    "聊天实时显示「对方正在输入…」，最多 3.5 秒自动消失（长连接断线重连 + 轮询兜底）",
-    "订单卡与系统卡片状态随订单实时刷新，按钮按买家/卖家视角分别下发"
+    "未读角标与消息页轮询大幅降频：角标 3 分钟一轮（原 20 秒），消息页停留时 60 秒（原 20 秒）",
+    "App 退到后台自动暂停全部轮询与聊天拉取，回到前台立刻补拉；原来的空闲心跳会一直叫醒云托管实例、白耗核时",
+    "聊天页长连接在线时兜底校准 15 秒改为 60 秒，长连接断开重连期间 3 秒改为 8 秒"
   ]
 }
