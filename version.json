@@ -1,18 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.25.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.25.apk",
-  "md5": "1edfcf892b3622eed919f71edb6049be",
-  "size": 44809393,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.26.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.26.apk",
+  "md5": "14c79272bfa12795c03314360c125c7c",
+  "size": 44825777,
   "publishedAt": "2026-12-19",
-  "versionCode": 150,
-  "versionName": "1.7.25",
+  "versionCode": 151,
+  "versionName": "1.7.26",
   "force": false,
-  "changelog": "聊天页升级：支持发图/拍照、订单卡片、表情、引用回复、2 分钟内撤回、聊天记录搜索",
+  "changelog": "语音消息：按住说话（60 秒上限）、播放/暂停、引用与 2 分钟内撤回",
   "notes": [
-    "聊天页升级：支持发图/拍照、订单卡片、表情、引用回复、2 分钟内撤回、聊天记录搜索",
-    "会话列表支持长按置顶、消息免打扰、删除会话（聊天记录平台留存）",
-    "卖家可在聊天页一键发送快捷短语，并新增快捷短语管理页",
-    "实名认证防冒用：一证一号、同一设备多账号风控复核、实名承诺留痕、证件照审核后清除；提现银行卡须与实名同名",
-    "隐私政策与用户协议同步更新"
+    "语音消息：按住说话（60 秒上限）、播放/暂停、引用与 2 分钟内撤回",
+    "聊天记录搜索扩展：订单卡（订单号/型号/订单）、图片、语音关键词可查",
+    "订单节点写入系统消息卡片：支付、发货、签收、超时自动签收、退款与售后状态变化",
+    "聊天长连接实时收发，保留轮询兜底；消息操作面板不再被键盘遮挡"
   ]
 }
