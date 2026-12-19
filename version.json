@@ -1,14 +1,18 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.24.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.24.apk",
-  "md5": "a2a2deecab6ac50f82a9012bce6895f9",
-  "size": 44727473,
-  "publishedAt": "2026-12-18",
-  "versionCode": 149,
-  "versionName": "1.7.24",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.25.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.25.apk",
+  "md5": "1edfcf892b3622eed919f71edb6049be",
+  "size": 44809393,
+  "publishedAt": "2026-12-19",
+  "versionCode": 150,
+  "versionName": "1.7.25",
   "force": false,
-  "changelog": "提现页已绑卡点击进入我的银行卡查看/更换页；更换流程文案与预留手机号掩码回显",
+  "changelog": "聊天页升级：支持发图/拍照、订单卡片、表情、引用回复、2 分钟内撤回、聊天记录搜索",
   "notes": [
-    "提现页已绑卡点击进入我的银行卡查看/更换页；更换流程文案与预留手机号掩码回显"
+    "聊天页升级：支持发图/拍照、订单卡片、表情、引用回复、2 分钟内撤回、聊天记录搜索",
+    "会话列表支持长按置顶、消息免打扰、删除会话（聊天记录平台留存）",
+    "卖家可在聊天页一键发送快捷短语，并新增快捷短语管理页",
+    "实名认证防冒用：一证一号、同一设备多账号风控复核、实名承诺留痕、证件照审核后清除；提现银行卡须与实名同名",
+    "隐私政策与用户协议同步更新"
   ]
 }
