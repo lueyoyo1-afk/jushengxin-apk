@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.31.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.31.apk",
-  "md5": "52b1dfa3a1c83fb136cd2c3aec7987ee",
-  "size": 44833969,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.32.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.32.apk",
+  "md5": "5c880353ccc652e030ff00c08e9941f4",
+  "size": 44850353,
   "publishedAt": "2026-12-19",
-  "versionCode": 156,
-  "versionName": "1.7.31",
+  "versionCode": 157,
+  "versionName": "1.7.32",
   "force": false,
-  "changelog": "消息页「还没有聊天」空态插画重绘：芯片居中对称、去掉乱码斑点与悬浮杂点，两个气泡层次更干净",
+  "changelog": "语音消息支持转文字：长按语音气泡选「转文字」，识别结果以白色文字卡显示在气泡下方、可「收起」/「展开文字」；同一会话双方共享识别结果",
   "notes": [
-    "消息页「还没有聊天」空态插画重绘：芯片居中对称、去掉乱码斑点与悬浮杂点，两个气泡层次更干净"
+    "语音消息支持转文字：长按语音气泡选「转文字」，识别结果以白色文字卡显示在气泡下方、可「收起」/「展开文字」；同一会话双方共享识别结果"
   ]
 }
