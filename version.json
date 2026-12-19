@@ -1,16 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.29.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.29.apk",
-  "md5": "92b492c27759fe7b4a4f8a80ba5c5f7c",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.30.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.30.apk",
+  "md5": "478e25709bc199d3f6c0dcc716d9b0aa",
   "size": 44842161,
   "publishedAt": "2026-12-19",
-  "versionCode": 154,
-  "versionName": "1.7.29",
+  "versionCode": 155,
+  "versionName": "1.7.30",
   "force": false,
-  "changelog": "登录页顶部图片在两个入口都改成柔和白渐变过渡，不再出现硬边",
+  "changelog": "登录页（微信一键登录 / 手机号登录）顶部图片改为柔和白渐变，已消除图片下沿的 1px 接缝灰线",
   "notes": [
-    "登录页顶部图片在两个入口都改成柔和白渐变过渡，不再出现硬边",
-    "登录请求超时由 15 秒放宽到 30 秒，并保留自动重试，减少云端冷启动时首次登录失败",
+    "登录页（微信一键登录 / 手机号登录）顶部图片改为柔和白渐变，已消除图片下沿的 1px 接缝灰线",
+    "登录请求超时由 15 秒放宽到 30 秒并保留一次自动重试，减少云端冷启动导致首次登录失败",
     "登录中按钮文案按实际通道显示「登录中…」"
   ]
 }
