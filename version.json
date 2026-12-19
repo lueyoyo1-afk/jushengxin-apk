@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.33.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.33.apk",
-  "md5": "51c39a79099bb8ead09aca36cbbe80b9",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.34.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.34.apk",
+  "md5": "8f0e5073089aad41f62fa3747482390c",
   "size": 44850353,
   "publishedAt": "2026-12-19",
-  "versionCode": 158,
-  "versionName": "1.7.33",
+  "versionCode": 159,
+  "versionName": "1.7.34",
   "force": false,
-  "changelog": "长按消息菜单改为微信式深色悬浮条：贴在气泡上方（放不下翻到下方），线性图标+文字横向排开，点空白关闭；语音「转文字/收起文字/展开文字」与引用/复制/撤回并排",
+  "changelog": "长按悬浮菜单收紧尺寸：条目 46×40dp、图标 15dp、文字 10sp，整体与语音气泡同高，不再一大块",
   "notes": [
-    "长按消息菜单改为微信式深色悬浮条：贴在气泡上方（放不下翻到下方），线性图标+文字横向排开，点空白关闭；语音「转文字/收起文字/展开文字」与引用/复制/撤回并排"
+    "长按悬浮菜单收紧尺寸：条目 46×40dp、图标 15dp、文字 10sp，整体与语音气泡同高，不再一大块"
   ]
 }
