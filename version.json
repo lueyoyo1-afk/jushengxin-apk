@@ -1,17 +1,19 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.39.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.39.apk",
-  "md5": "a5a56b250898b7990cf007049115c71b",
-  "size": 45018345,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.40.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.40.apk",
+  "md5": "224783f2737141d3acfd77f590b3f84f",
+  "size": 45034729,
   "publishedAt": "2026-12-21",
-  "versionCode": 164,
-  "versionName": "1.7.39",
+  "versionCode": 165,
+  "versionName": "1.7.40",
   "force": false,
-  "changelog": "新消息系统通知：App 在别的页面时来新咨询或回复会弹系统通知",
+  "changelog": "首页 0 结果不再多显示「没有更多了」",
   "notes": [
-    "新消息系统通知：App 在别的页面时来新咨询或回复会弹系统通知",
-    "系统通知支持未读与已读：进通知页后底栏角标清零",
-    "消息、我的商品、订单均支持页内搜索，卖家商品可批量下架、重新上架、改价、改库存",
-    "聊天翻历史时新消息不再强行拉到底，底部浮「有新消息」胶囊"
+    "首页 0 结果不再多显示「没有更多了」",
+    "登录页去掉「演示阶段」提示用词",
+    "编辑资料错字与重复提示修正",
+    "商品卡非实拍角标、意见反馈与系统通知文案统一",
+    "商品详情主图加载增加骨架占位",
+    "聊天快捷问句右侧渐隐提示可横滑"
   ]
 }
