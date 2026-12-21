@@ -1,17 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.37.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.37.apk",
-  "md5": "65bd895bb36fba148910c2229680bc85",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.38.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.38.apk",
+  "md5": "37766813b97d57c1b4a4f09b741acf99",
   "size": 44981425,
   "publishedAt": "2026-12-21",
-  "versionCode": 162,
-  "versionName": "1.7.37",
+  "versionCode": 163,
+  "versionName": "1.7.38",
   "force": false,
-  "changelog": "商品卡显示含税/未税与个人/企业标签",
+  "changelog": "底部消息 tab 新增未读数字角标，新消息来了会弹动提醒",
   "notes": [
-    "商品卡显示含税/未税与个人/企业标签",
-    "价格提醒改按在售最低价触发",
-    "卖家支持复制商品发布，自动带入上次交易条件",
-    "买家咨询支持按未读、置顶筛选"
+    "底部消息 tab 新增未读数字角标，新消息来了会弹动提醒"
   ]
 }
