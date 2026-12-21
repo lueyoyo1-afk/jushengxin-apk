@@ -1,14 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.35.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.35.apk",
-  "md5": "5869117a6272c44625333cccac28d9f9",
-  "size": 44850353,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.36.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.36.apk",
+  "md5": "7bad855feaa000f446e9d23f55ed53b5",
+  "size": 44965041,
   "publishedAt": "2026-12-21",
-  "versionCode": 160,
-  "versionName": "1.7.35",
+  "versionCode": 161,
+  "versionName": "1.7.36",
   "force": false,
-  "changelog": "长按菜单改为 QQ 式纯文字横条",
+  "changelog": "聊天支持发商品卡、消息多选转发收藏",
   "notes": [
-    "长按菜单改为 QQ 式纯文字横条"
+    "聊天支持发商品卡、消息多选转发收藏",
+    "订单支持在线申请电子发票",
+    "新增一键已读与浏览足迹",
+    "聊天新增交易安全提示"
   ]
 }
