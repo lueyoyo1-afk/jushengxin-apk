@@ -1,16 +1,19 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.41.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.41.apk",
-  "md5": "0f83fed070a650a56ee3c75e3a9affff",
-  "size": 45001961,
-  "publishedAt": "2026-12-21",
-  "versionCode": 166,
-  "versionName": "1.7.41",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.42.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.42.apk",
+  "md5": "c2ba4349f6289ac301c1474789e6c536",
+  "size": 45083881,
+  "publishedAt": "2026-12-22",
+  "versionCode": 167,
+  "versionName": "1.7.42",
   "force": false,
-  "changelog": "全部弹窗统一为自绘组件（居中确认框、操作菜单）",
+  "changelog": "新增「常购清单」：常买的型号可勾选一键加购，订单里支持「再来一单」",
   "notes": [
-    "全部弹窗统一为自绘组件（居中确认框、操作菜单）",
-    "底部弹层把手改为自绘样式",
-    "系统 Toast 全部改为应用内自绘提示"
+    "新增「常购清单」：常买的型号可勾选一键加购，订单里支持「再来一单」",
+    "搜索和筛选可按发货时效找货，排序新增「发货最快」",
+    "卖家发货超时会收到提醒并计入店铺信用，买家可在订单里看到超时标记",
+    "店铺支持关注：关注后店铺上新会收到通知，可在「我的」里查看关注的店铺",
+    "我的订单支持导出对账单，可按时间范围导出并分享",
+    "卖家可对待付款订单调整价格，买家会收到改价通知"
   ]
 }
