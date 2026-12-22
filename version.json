@@ -1,19 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.42.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.42.apk",
-  "md5": "c2ba4349f6289ac301c1474789e6c536",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.43.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.43.apk",
+  "md5": "d5904aa9afe87f123f494f0ee45d18bb",
   "size": 45083881,
   "publishedAt": "2026-12-22",
-  "versionCode": 167,
-  "versionName": "1.7.42",
+  "versionCode": 168,
+  "versionName": "1.7.43",
   "force": false,
-  "changelog": "新增「常购清单」：常买的型号可勾选一键加购，订单里支持「再来一单」",
+  "changelog": "登录页移除暂未开放的手机号登录入口，只保留微信登录与先逛逛",
   "notes": [
-    "新增「常购清单」：常买的型号可勾选一键加购，订单里支持「再来一单」",
-    "搜索和筛选可按发货时效找货，排序新增「发货最快」",
-    "卖家发货超时会收到提醒并计入店铺信用，买家可在订单里看到超时标记",
-    "店铺支持关注：关注后店铺上新会收到通知，可在「我的」里查看关注的店铺",
-    "我的订单支持导出对账单，可按时间范围导出并分享",
-    "卖家可对待付款订单调整价格，买家会收到改价通知"
+    "登录页移除暂未开放的手机号登录入口，只保留微信登录与先逛逛",
+    "用户协议、隐私政策等文书统一为 App 口径，反馈与通知入口路径与实际一致",
+    "发布求购、发布商品、卖家入驻、确认订单、发布报价等表单空提交时直接提示原因并定位到出错区块",
+    "购物车清空增加二次确认，避免误触清空整车"
   ]
 }
