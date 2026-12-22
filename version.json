@@ -1,17 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.45.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.45.apk",
-  "md5": "829e578a8486b7de023f63ed03fd9400",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.46.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.46.apk",
+  "md5": "25eaef890b2710c2cf7dc336d1881a95",
   "size": 45083881,
   "publishedAt": "2026-12-22",
-  "versionCode": 170,
-  "versionName": "1.7.45",
+  "versionCode": 171,
+  "versionName": "1.7.46",
   "force": false,
-  "changelog": "修复求购详情「我要报价」按钮置灰点不动：现在卖家可正常进入报价",
+  "changelog": "登记发货等订单动作页提交失败补 Toast 与自动定位",
   "notes": [
-    "修复求购详情「我要报价」按钮置灰点不动：现在卖家可正常进入报价",
-    "发布报价页校验未通过时弹出提示并定位到报价信息",
-    "聊天首次加载失败改为整页错误提示并带「重试」按钮，不用退出重进",
-    "商品详情数据格固定四格，未填交期显示「—」，从列表进入页面高度不再跳动"
+    "登记发货等订单动作页提交失败补 Toast 与自动定位",
+    "清理界面技术字样：钱包账单渠道、支付不可用原因、通知重复字",
+    "店铺在售数改实时统计；信用分建议文案修正"
   ]
 }
