@@ -1,17 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.43.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.43.apk",
-  "md5": "d5904aa9afe87f123f494f0ee45d18bb",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.44.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.44.apk",
+  "md5": "e35bca70a39bf258e8d9401550a421d8",
   "size": 45083881,
   "publishedAt": "2026-12-22",
-  "versionCode": 168,
-  "versionName": "1.7.43",
+  "versionCode": 169,
+  "versionName": "1.7.44",
   "force": false,
-  "changelog": "登录页移除暂未开放的手机号登录入口，只保留微信登录与先逛逛",
+  "changelog": "恢复登录页「手机号登录」入口，不再隐藏",
   "notes": [
-    "登录页移除暂未开放的手机号登录入口，只保留微信登录与先逛逛",
-    "用户协议、隐私政策等文书统一为 App 口径，反馈与通知入口路径与实际一致",
-    "发布求购、发布商品、卖家入驻、确认订单、发布报价等表单空提交时直接提示原因并定位到出错区块",
-    "购物车清空增加二次确认，避免误触清空整车"
+    "恢复登录页「手机号登录」入口，不再隐藏"
   ]
 }
