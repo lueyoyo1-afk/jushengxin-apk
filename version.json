@@ -1,16 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.49.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.49.apk",
-  "md5": "5a9c6ece909cfa191e225aa514bfa9ab",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.50.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.50.apk",
+  "md5": "f8eaeb58c6b662b52146840755cef9c6",
   "size": 45100265,
   "publishedAt": "2026-12-23",
-  "versionCode": 174,
-  "versionName": "1.7.49",
+  "versionCode": 175,
+  "versionName": "1.7.50",
   "force": false,
-  "changelog": "新增型号提醒：订阅型号或发布求购后，卖家上架该型号新商品时提醒你",
+  "changelog": "详情页移除阶梯价展示，只保留价格历史",
   "notes": [
-    "新增型号提醒：订阅型号或发布求购后，卖家上架该型号新商品时提醒你",
-    "搜索筛选支持价格区间、可售库存下限、品牌与封装多选、自定义发货天数",
-    "求购详情显示有效期，发布者可一键续期 30 天"
+    "详情页移除阶梯价展示，只保留价格历史",
+    "发布求购后提示：该型号有新商品上架会在消息通知提醒你",
+    "页面标题统一为「型号提醒」"
   ]
 }
