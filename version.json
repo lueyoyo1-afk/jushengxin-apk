@@ -1,17 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.47.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.47.apk",
-  "md5": "ddfd63eb42ab0236e5131617362f7c94",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.48.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.48.apk",
+  "md5": "88f6176998ba770623dd017213c22199",
   "size": 45083881,
-  "publishedAt": "2026-12-22",
-  "versionCode": 172,
-  "versionName": "1.7.47",
+  "publishedAt": "2026-12-23",
+  "versionCode": 173,
+  "versionName": "1.7.48",
   "force": false,
-  "changelog": "报价确认与举报页金额不再重复显示¥",
+  "changelog": "统一数量单位为「片」：商品、购物车、下单、订单、售后与求购报价口径一致",
   "notes": [
-    "报价确认与举报页金额不再重复显示¥",
-    "接受报价、提交报价、发布求购后求购详情与大厅自动刷新",
-    "发布求购数量单位统一为片",
-    "热门型号暂无报价时正常显示暂无报价"
+    "统一数量单位为「片」：商品、购物车、下单、订单、售后与求购报价口径一致",
+    "修复管理端售后台账按退款单号/运单号/订单号/店铺名搜索无结果"
   ]
 }
