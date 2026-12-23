@@ -1,15 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.51.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.51.apk",
-  "md5": "991dda9df4ca13c5d076723c654631d2",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.52.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.52.apk",
+  "md5": "6c5a5bb70fb45465790b384f19f2b9a4",
   "size": 45100265,
   "publishedAt": "2026-12-23",
-  "versionCode": 176,
-  "versionName": "1.7.51",
+  "versionCode": 177,
+  "versionName": "1.7.52",
   "force": false,
-  "changelog": "修复店铺评价时间直接显示 ISO 时间串的问题",
+  "changelog": "订单详情时间统一显示为四位年份",
   "notes": [
-    "修复店铺评价时间直接显示 ISO 时间串的问题",
-    "详情页价格旁入口统一为「型号提醒」"
+    "订单详情时间统一显示为四位年份"
   ]
 }
