@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.54.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.54.apk",
-  "md5": "e2d7159f92ef91ffe4642d0de57b0318",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.55.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.55.apk",
+  "md5": "d833cb0babdeea0998bbacf7c2c6757c",
   "size": 45100265,
   "publishedAt": "2026-12-23",
-  "versionCode": 179,
-  "versionName": "1.7.54",
+  "versionCode": 180,
+  "versionName": "1.7.55",
   "force": false,
-  "changelog": "搜索联想：暂无在售的型号不再显示参考价，避免误以为可按该价购买",
+  "changelog": "详情页加购反馈升级：底栏新增购物车入口与数字角标，加购后按钮变绿打勾1.2秒、角标+1弹跳并带轻触感反馈",
   "notes": [
-    "搜索联想：暂无在售的型号不再显示参考价，避免误以为可按该价购买"
+    "详情页加购反馈升级：底栏新增购物车入口与数字角标，加购后按钮变绿打勾1.2秒、角标+1弹跳并带轻触感反馈"
   ]
 }
