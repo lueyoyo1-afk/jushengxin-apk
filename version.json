@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.53.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.53.apk",
-  "md5": "bf33b9f5ffa09ffe288a05eca9a7bbf1",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.54.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.54.apk",
+  "md5": "e2d7159f92ef91ffe4642d0de57b0318",
   "size": 45100265,
   "publishedAt": "2026-12-23",
-  "versionCode": 178,
-  "versionName": "1.7.53",
+  "versionCode": 179,
+  "versionName": "1.7.54",
   "force": false,
-  "changelog": "修复关注店铺/收藏等页面不刷新、已签收订单无评价入口、实名获取验证码无提示、求购买家视角出现报价字样",
+  "changelog": "搜索联想：暂无在售的型号不再显示参考价，避免误以为可按该价购买",
   "notes": [
-    "修复关注店铺/收藏等页面不刷新、已签收订单无评价入口、实名获取验证码无提示、求购买家视角出现报价字样"
+    "搜索联想：暂无在售的型号不再显示参考价，避免误以为可按该价购买"
   ]
 }
