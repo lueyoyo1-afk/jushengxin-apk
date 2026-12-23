@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.57.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.57.apk",
-  "md5": "48c43eb21ed3cba2a279cc55ae327252",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.58.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.58.apk",
+  "md5": "271a1ae88729484222617119306b8fff",
   "size": 45116649,
   "publishedAt": "2026-12-23",
-  "versionCode": 182,
-  "versionName": "1.7.57",
+  "versionCode": 183,
+  "versionName": "1.7.58",
   "force": false,
-  "changelog": "修复详情页选数量弹层的交易说明：原来写「卖家确认库存后再付款」是错的（提交即待付款、可直接付款，卖家确认是接单动作），改为与确认订单页同口径；弹层服务行不再重复包邮；首页服务承诺条同口径更正",
+  "changelog": "详情页三处按用户反馈改版：①页脚三行小字全删（替代关系脚注、更新·浏览、价格随时确认），只留举报；②选数量弹层减负并跟入口走单按钮，点数字可直接输入任意数量（如50/500）、步长随起订量，缺货改为问卖家；③评价卡筛选换全站 ChipTabs、与分隔线留 12dp、星级分布列对齐",
   "notes": [
-    "修复详情页选数量弹层的交易说明：原来写「卖家确认库存后再付款」是错的（提交即待付款、可直接付款，卖家确认是接单动作），改为与确认订单页同口径；弹层服务行不再重复包邮；首页服务承诺条同口径更正"
+    "详情页三处按用户反馈改版：①页脚三行小字全删（替代关系脚注、更新·浏览、价格随时确认），只留举报；②选数量弹层减负并跟入口走单按钮，点数字可直接输入任意数量（如50/500）、步长随起订量，缺货改为问卖家；③评价卡筛选换全站 ChipTabs、与分隔线留 12dp、星级分布列对齐"
   ]
 }
