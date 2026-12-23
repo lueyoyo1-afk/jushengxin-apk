@@ -1,14 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.55.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.55.apk",
-  "md5": "d833cb0babdeea0998bbacf7c2c6757c",
-  "size": 45100265,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.56.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.56.apk",
+  "md5": "44d58622a6196ee0514486236e515b13",
+  "size": 45116649,
   "publishedAt": "2026-12-23",
-  "versionCode": 180,
-  "versionName": "1.7.55",
+  "versionCode": 181,
+  "versionName": "1.7.56",
   "force": false,
-  "changelog": "详情页加购反馈升级：底栏新增购物车入口与数字角标，加购后按钮变绿打勾1.2秒、角标+1弹跳并带轻触感反馈",
+  "changelog": "商品详情页：点「加入购物车」/「立即下单」先弹出半屏选数量弹层（商品摘要、数量步进、票税交期、小计），确认后再加购或进确认订单页",
   "notes": [
-    "详情页加购反馈升级：底栏新增购物车入口与数字角标，加购后按钮变绿打勾1.2秒、角标+1弹跳并带轻触感反馈"
+    "商品详情页：点「加入购物车」/「立即下单」先弹出半屏选数量弹层（商品摘要、数量步进、票税交期、小计），确认后再加购或进确认订单页",
+    "弹层里选好的数量直接带入确认订单页；已在购物车的同款按所选数量累加，加购后按钮变绿打勾、角标按数量跳动"
   ]
 }
