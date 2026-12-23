@@ -1,15 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.48.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.48.apk",
-  "md5": "88f6176998ba770623dd017213c22199",
-  "size": 45083881,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.49.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.49.apk",
+  "md5": "5a9c6ece909cfa191e225aa514bfa9ab",
+  "size": 45100265,
   "publishedAt": "2026-12-23",
-  "versionCode": 173,
-  "versionName": "1.7.48",
+  "versionCode": 174,
+  "versionName": "1.7.49",
   "force": false,
-  "changelog": "统一数量单位为「片」：商品、购物车、下单、订单、售后与求购报价口径一致",
+  "changelog": "新增型号提醒：订阅型号或发布求购后，卖家上架该型号新商品时提醒你",
   "notes": [
-    "统一数量单位为「片」：商品、购物车、下单、订单、售后与求购报价口径一致",
-    "修复管理端售后台账按退款单号/运单号/订单号/店铺名搜索无结果"
+    "新增型号提醒：订阅型号或发布求购后，卖家上架该型号新商品时提醒你",
+    "搜索筛选支持价格区间、可售库存下限、品牌与封装多选、自定义发货天数",
+    "求购详情显示有效期，发布者可一键续期 30 天"
   ]
 }
