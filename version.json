@@ -1,16 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.50.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.50.apk",
-  "md5": "f8eaeb58c6b662b52146840755cef9c6",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.51.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.51.apk",
+  "md5": "991dda9df4ca13c5d076723c654631d2",
   "size": 45100265,
   "publishedAt": "2026-12-23",
-  "versionCode": 175,
-  "versionName": "1.7.50",
+  "versionCode": 176,
+  "versionName": "1.7.51",
   "force": false,
-  "changelog": "详情页移除阶梯价展示，只保留价格历史",
+  "changelog": "修复店铺评价时间直接显示 ISO 时间串的问题",
   "notes": [
-    "详情页移除阶梯价展示，只保留价格历史",
-    "发布求购后提示：该型号有新商品上架会在消息通知提醒你",
-    "页面标题统一为「型号提醒」"
+    "修复店铺评价时间直接显示 ISO 时间串的问题",
+    "详情页价格旁入口统一为「型号提醒」"
   ]
 }
