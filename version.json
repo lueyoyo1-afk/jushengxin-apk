@@ -1,17 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.60.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.60.apk",
-  "md5": "56b02ebb6cb7f9824854a44d5f00ad00",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.61.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.61.apk",
+  "md5": "af1e9b3c11ce7c10f2243d00b7d384d6",
   "size": 45165801,
-  "publishedAt": "2026-12-23",
-  "versionCode": 185,
-  "versionName": "1.7.60",
+  "publishedAt": "2026-12-24",
+  "versionCode": 186,
+  "versionName": "1.7.61",
   "force": false,
-  "changelog": "合规升级：首次启动强制阅读《巨省芯用户公约》，5 秒倒计时结束后方可同意或退出",
+  "changelog": "检验模式 V2.1：下单可选不验货/抽检/全检，报告按件计数、不对单判；我的页数字行改红点角标；详情底栏购物车图标移除",
   "notes": [
-    "合规升级：首次启动强制阅读《巨省芯用户公约》，5 秒倒计时结束后方可同意或退出",
-    "全站统一「平台仅撮合、不担保交易、不垫付、不赔付」口径，新增防骗指南与规则中心（9 组 27 条）",
-    "未实名不可发布商品/求购、报价、发起会话、下单、付款与提现",
-    "收银台付款前须勾选确认「平台不担保交易、不垫付、不赔付」"
+    "检验模式 V2.1：下单可选不验货/抽检/全检，报告按件计数、不对单判；我的页数字行改红点角标；详情底栏购物车图标移除"
   ]
 }
