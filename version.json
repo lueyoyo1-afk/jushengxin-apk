@@ -1,14 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.62.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.62.apk",
-  "md5": "8881d31d34b17c42fb21083904c1e731",
-  "size": 45165801,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.63.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.63.apk",
+  "md5": "f2c344990533bf52f9809ea567a4a07b",
+  "size": 45182185,
   "publishedAt": "2026-12-24",
-  "versionCode": 187,
-  "versionName": "1.7.62",
+  "versionCode": 188,
+  "versionName": "1.7.63",
   "force": false,
-  "changelog": "售后按件部分退款：退货退款可填协商金额（默认全额，上限订单实付），不良件按件协商；小程序端补《用户公约》强制确认（待开发者工具上传）",
+  "changelog": "改价涨降都需买家同意（订单页与聊天卡片可确认）",
   "notes": [
-    "售后按件部分退款：退货退款可填协商金额（默认全额，上限订单实付），不良件按件协商；小程序端补《用户公约》强制确认（待开发者工具上传）"
+    "改价涨降都需买家同意（订单页与聊天卡片可确认）",
+    "已付款订单不可单方关闭：缺货取消申请+超期未发货自动退款+违约处罚档",
+    "公约升 2026.12.25 新增 6 条；低价偏离校验；商品页展示准时发货率"
   ]
 }
