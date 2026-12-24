@@ -1,16 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.63.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.63.apk",
-  "md5": "f2c344990533bf52f9809ea567a4a07b",
-  "size": 45182185,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.64.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.64.apk",
+  "md5": "9499f15bbc1713efd0531d9774d5dfd2",
+  "size": 45247721,
   "publishedAt": "2026-12-24",
-  "versionCode": 188,
-  "versionName": "1.7.63",
+  "versionCode": 189,
+  "versionName": "1.7.64",
   "force": false,
-  "changelog": "改价涨降都需买家同意（订单页与聊天卡片可确认）",
+  "changelog": "确认收货可逐批核对件数：数量不符可直接提交差异工单（少发按件退款或补寄、多发可留下或退回、错发转售后）",
   "notes": [
-    "改价涨降都需买家同意（订单页与聊天卡片可确认）",
-    "已付款订单不可单方关闭：缺货取消申请+超期未发货自动退款+违约处罚档",
-    "公约升 2026.12.25 新增 6 条；低价偏离校验；商品页展示准时发货率"
+    "确认收货可逐批核对件数：数量不符可直接提交差异工单（少发按件退款或补寄、多发可留下或退回、错发转售后）",
+    "商品列表按到手价（起订量对应总价）排序，质量扣分卖家自动靠后"
   ]
 }
