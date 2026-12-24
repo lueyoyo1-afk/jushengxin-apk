@@ -1,15 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.64.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.64.apk",
-  "md5": "9499f15bbc1713efd0531d9774d5dfd2",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.65.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.65.apk",
+  "md5": "a459c9ad46acd02ea1dc420fbbd3251e",
   "size": 45247721,
   "publishedAt": "2026-12-24",
-  "versionCode": 189,
-  "versionName": "1.7.64",
+  "versionCode": 190,
+  "versionName": "1.7.65",
   "force": false,
-  "changelog": "确认收货可逐批核对件数：数量不符可直接提交差异工单（少发按件退款或补寄、多发可留下或退回、错发转售后）",
+  "changelog": "签收后 15 天内仍可补报件数差异：订单详情新增「件数有差异？去补报」入口（仅提工单，不再签收）",
   "notes": [
-    "确认收货可逐批核对件数：数量不符可直接提交差异工单（少发按件退款或补寄、多发可留下或退回、错发转售后）",
-    "商品列表按到手价（起订量对应总价）排序，质量扣分卖家自动靠后"
+    "签收后 15 天内仍可补报件数差异：订单详情新增「件数有差异？去补报」入口（仅提工单，不再签收）",
+    "商品列表质量档位排序查询优化，列表响应更快"
   ]
 }
