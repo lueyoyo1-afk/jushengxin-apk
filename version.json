@@ -1,15 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.65.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.65.apk",
-  "md5": "a459c9ad46acd02ea1dc420fbbd3251e",
-  "size": 45247721,
-  "publishedAt": "2026-12-24",
-  "versionCode": 190,
-  "versionName": "1.7.65",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.66.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.66.apk",
+  "md5": "ad8127f8d5ae5a1e7e1ffc878a2fd749",
+  "size": 45509865,
+  "publishedAt": "2026-12-25",
+  "versionCode": 191,
+  "versionName": "1.7.66",
   "force": false,
-  "changelog": "签收后 15 天内仍可补报件数差异：订单详情新增「件数有差异？去补报」入口（仅提工单，不再签收）",
+  "changelog": "消息页改进：30 天前对话折叠/一键清除、置顶与取消置顶平滑上移、消息页配色统一、切页弹入动效、左滑操作文字显示修复、滚动条浅灰",
   "notes": [
-    "签收后 15 天内仍可补报件数差异：订单详情新增「件数有差异？去补报」入口（仅提工单，不再签收）",
-    "商品列表质量档位排序查询优化，列表响应更快"
+    "消息页改进：30 天前对话折叠/一键清除、置顶与取消置顶平滑上移、消息页配色统一、切页弹入动效、左滑操作文字显示修复、滚动条浅灰",
+    "卖家「我的商品」页头新增「发布商品」主按钮"
   ]
 }
