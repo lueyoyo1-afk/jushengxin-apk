@@ -1,15 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.74.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.74.apk",
-  "md5": "f45b779a700108e940b8032a505a589a",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.75.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.75.apk",
+  "md5": "915185d399a3f84b5ebb2fd28cfd5727",
   "size": 45828512,
   "publishedAt": "2026-12-29",
-  "versionCode": 199,
-  "versionName": "1.7.74",
+  "versionCode": 200,
+  "versionName": "1.7.75",
   "force": false,
-  "changelog": "买家端求购详情不再出现卖家「去上架该型号」：双端动作按当前端区分（买家端只给「我也求购」）",
+  "changelog": "精简「新店起步」解锁提示文案：从五句话压缩成一句——先在卖家工作台完成「新店起步」三步，完成前在售商品最多 1 个",
   "notes": [
-    "买家端求购详情不再出现卖家「去上架该型号」：双端动作按当前端区分（买家端只给「我也求购」）",
-    "卖家端工作台「求购大厅」不再受新店起步锁定，新店也能看需求选品（发布商品仍按三步顺序解锁）"
+    "精简「新店起步」解锁提示文案：从五句话压缩成一句——先在卖家工作台完成「新店起步」三步，完成前在售商品最多 1 个"
   ]
 }
