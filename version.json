@@ -1,16 +1,17 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.68.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.68.apk",
-  "md5": "14e8422498446babc306607b11be5aad",
-  "size": 45772009,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.69.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.69.apk",
+  "md5": "978c52e915ccbfbb434feae14792dd95",
+  "size": 45828512,
   "publishedAt": "2026-12-29",
-  "versionCode": 193,
-  "versionName": "1.7.68",
+  "versionCode": 194,
+  "versionName": "1.7.69",
   "force": false,
-  "changelog": "我的 › 常用工具排版重做：收藏+型号提醒、收货地址 / 我的钱包 / 发票管理 两行对齐网格，入口更规整好找",
+  "changelog": "卖家首次引导改版：点击式高亮，只亮当前要做的一步，点高亮处走真实流程，其余区域点不了",
   "notes": [
-    "我的 › 常用工具改为两行对齐网格：第一行「我的收藏（含收藏数量）」+「型号提醒」，第二行「收货地址 / 我的钱包 / 发票管理」三个等宽入口",
-    "全部磁贴统一圆角、阴影与按压反馈；发票管理收进工具网格，不再单独占一条横条",
-    "其余功能与 1.7.67 一致（发票管理、表格导入、卖家订单、确认收货核对等）"
+    "卖家新店首次进入工作台改为点击式引导：只高亮当前要完成的一步（了解发货与取消规则 → 补齐店铺资料 → 发布首个商品），周围变暗不可点；点高亮处进入真实页面，做完返回自动推进下一步，随时可跳过，头部「?」可重看",
+    "新店起步卡按真实进度打勾、三步完成自动隐去；不再置灰锁定工作台其他功能",
+    "商品管理页「发布商品」改为右下角悬浮按钮，拇指可达；卖家底栏顺序调整为 工作台 / 商品 / 订单 / 消息 / 店铺",
+    "桌面图标换成官方 LOGO（白底深蓝字标）"
   ]
 }
