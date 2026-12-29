@@ -1,14 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.75.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.75.apk",
-  "md5": "915185d399a3f84b5ebb2fd28cfd5727",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.76.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.76.apk",
+  "md5": "463915e259f47d2f65b6a66f4a5671d3",
   "size": 45828512,
   "publishedAt": "2026-12-29",
-  "versionCode": 200,
-  "versionName": "1.7.75",
+  "versionCode": 201,
+  "versionName": "1.7.76",
   "force": false,
-  "changelog": "精简「新店起步」解锁提示文案：从五句话压缩成一句——先在卖家工作台完成「新店起步」三步，完成前在售商品最多 1 个",
+  "changelog": "求购大厅空态去掉三步说明卡，只留一句提示和发布按钮",
   "notes": [
-    "精简「新店起步」解锁提示文案：从五句话压缩成一句——先在卖家工作台完成「新店起步」三步，完成前在售商品最多 1 个"
+    "求购大厅空态去掉三步说明卡，只留一句提示和发布按钮",
+    "修复「发布求购」等胶囊按钮文字偏下：去掉按钮内层多余的点击热区包装"
   ]
 }
