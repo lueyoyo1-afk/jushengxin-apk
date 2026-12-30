@@ -1,16 +1,18 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.80.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.80.apk",
-  "md5": "2dce8a01633f209eab57b5410ff00c19",
-  "size": 45844886,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.81.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.81.apk",
+  "md5": "5db680b604452d4e0af892af628f7a8d",
+  "size": 67375168,
   "publishedAt": "2026-12-30",
-  "versionCode": 205,
-  "versionName": "1.7.80",
+  "versionCode": 206,
+  "versionName": "1.7.81",
   "force": false,
-  "changelog": "装过旧版（1.7.78 及更早）的请注意：本版起更换了应用签名，必须先卸载旧版再装新版。先保存下载页 https://lueyoyo1-afk.github.io/jushengxin-apk/（复制链接到微信/备忘录，或截屏二维码），卸载旧版后用浏览器打开该链接重新下载；登录数据都在云端，不受影响",
+  "changelog": "实名认证页全新改版：证件类型分段选择、验证码内联、承诺卡重排",
   "notes": [
-    "装过旧版（1.7.78 及更早）的请注意：本版起更换了应用签名，必须先卸载旧版再装新版。先保存下载页 https://lueyoyo1-afk.github.io/jushengxin-apk/（复制链接到微信/备忘录，或截屏二维码），卸载旧版后用浏览器打开该链接重新下载；登录数据都在云端，不受影响",
-    "更新弹窗新增下载页与「复制链接」按钮；下载的安装包会同时存一份到手机「下载」文件夹，卸载后可在 文件管理 → 下载 找到",
-    "下载页修复二维码图片不显示，并写明卸载重装三步"
+    "实名认证页全新改版：证件类型分段选择、验证码内联、承诺卡重排",
+    "证件照上传后自动识别姓名 / 证件号 / 有效期，证件过期当场提醒",
+    "审核中页面自动刷新，支持撤回申请；被驳回可直接复用上次照片重新提交",
+    "审核通过后不再留存证件照原件；无照片模式文案同步收口",
+    "修复实名页二次进入显示旧表单、照片重传后红字不消失等问题"
   ]
 }
