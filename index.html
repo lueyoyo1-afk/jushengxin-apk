@@ -44,6 +44,10 @@
   li{font-size:13.5px;color:var(--ink2);margin-bottom:6px}
   li b{color:var(--ink)}
   .note{font-size:12px;color:var(--ink3);line-height:1.7;margin-top:10px}
+  .linkrow{display:flex;align-items:center;gap:8px;margin-top:10px;padding:8px 8px 8px 10px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+  .linktext{flex:1;font-size:12px;color:var(--ink2);word-break:break-all}
+  .copybtn{flex:none;border:0;background:var(--brand);color:#fff;font-size:12px;font-weight:600;padding:7px 11px;border-radius:8px;cursor:pointer;font-family:inherit}
+  .copybtn:active{opacity:.88}
   .ok{color:var(--ok)}
 </style>
 </head>
@@ -60,15 +64,22 @@
 
   <div class="card">
     <div class="ver">
-      <b>v1.7.79</b>
+      <b>v1.7.80</b>
       <span class="tag">安卓安装包</span>
     </div>
     <div class="meta">43.7 MB · 2026-12-30</div>
-    <div class="meta">MD5 1aa13e3599b1b2b58792fab87b9933c4</div>
-    <a class="btn" href="./jushengxin-v1.7.79.apk" download>下载安装包</a>
+    <div class="meta">MD5 2dce8a01633f209eab57b5410ff00c19</div>
+    <a class="btn" href="./jushengxin-v1.7.80.apk" download>下载安装包</a>
     <div class="note">
-      <b style="color:#b42318">本版起更换了应用签名：手机里装过旧版的，请先卸载旧版再安装本版</b>（数据在云端，登录后不受影响）；<br>
-      此后各版本可直接<b>覆盖安装</b>，不需要卸载。首次安装时系统会提示「未知来源应用」，选择允许即可。
+      <b style="color:#b42318">装过旧版（1.7.78 及更早）的：本版起更换了应用签名，必须先卸载旧版再装本版</b>（数据在云端，登录后都在）。<br>
+      ① 先保存本页：点下面「复制链接」存到微信/备忘录，或截屏本页二维码/加入浏览器收藏；<br>
+      ② 卸载手机里的旧版；<br>
+      ③ 用浏览器打开本页重新下载安装。此后各版本可直接<b>覆盖安装</b>，不用再卸载。<br>
+      首次安装时系统会提示「未知来源应用」，选择允许即可。1.7.80 起下载的安装包还会自动存一份到手机「下载」文件夹，卸载后在 文件管理 → 下载 也能找到。
+    </div>
+    <div class="linkrow">
+      <span class="linktext">https://lueyoyo1-afk.github.io/jushengxin-apk/</span>
+      <button type="button" class="copybtn" id="copybtn" onclick="copyPageLink()">复制链接</button>
     </div>
   </div>
 
@@ -88,7 +99,16 @@
   <h2>本次更新</h2>
   <div class="card">
     <ul>
-      <li>重要：本版更换了应用签名，请先卸载旧版再安装新版；登录后数据都在云端，不受影响</li>
+      <li>装过旧版（1.7.78 及更早）的请注意：本版起更换了应用签名，必须先卸载旧版再装新版。先保存下载页 https://lueyoyo1-afk.github.io/jushengxin-apk/（复制链接到微信/备忘录，或截屏二维码），卸载旧版后用浏览器打开该链接重新下载；登录数据都在云端，不受影响</li>
+      <li>更新弹窗新增下载页与「复制链接」按钮；下载的安装包会同时存一份到手机「下载」文件夹，卸载后可在 文件管理 → 下载 找到</li>
+      <li>下载页修复二维码图片不显示，并写明卸载重装三步</li>
+    </ul>
+  </div>
+
+  <h2>1.7.79</h2>
+  <div class="card">
+    <ul>
+<li>重要：本版更换了应用签名，请先卸载旧版再安装新版；登录后数据都在云端，不受影响</li>
       <li>安装前自动校验安装包指纹与签名，下载被篡改会拒绝安装</li>
     </ul>
   </div>
@@ -1040,6 +1060,22 @@
   </div>
 
 </div>
+<script>
+function copyPageLink(){
+  var url='https://lueyoyo1-afk.github.io/jushengxin-apk/';
+  var btn=document.getElementById('copybtn');
+  function done(){btn.textContent='已复制';setTimeout(function(){btn.textContent='复制链接'},1600);}
+  function fallback(){
+    var t=document.createElement('textarea');t.value=url;t.style.position='fixed';t.style.opacity='0';
+    document.body.appendChild(t);t.select();
+    try{if(document.execCommand('copy'))done();}catch(e){}
+    document.body.removeChild(t);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done,fallback);
+  }else{fallback();}
+}
+</script>
 </body>
 </html>
 
