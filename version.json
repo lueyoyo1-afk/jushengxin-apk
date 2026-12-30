@@ -1,14 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.77.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.77.apk",
-  "md5": "96236ac0ee3076cfc457053d9738eb48",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.78.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.78.apk",
+  "md5": "ba276a1c7842687b6149e4ea7c995f38",
   "size": 45828512,
   "publishedAt": "2026-12-30",
-  "versionCode": 202,
-  "versionName": "1.7.77",
+  "versionCode": 203,
+  "versionName": "1.7.78",
   "force": false,
-  "changelog": "修复订单详情「查看物流」按钮高度与文字居中",
+  "changelog": "店铺设置必填项加红色星标",
   "notes": [
-    "修复订单详情「查看物流」按钮高度与文字居中"
+    "店铺设置必填项加红色星标"
   ]
 }
