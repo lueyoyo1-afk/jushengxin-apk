@@ -1,14 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.78.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.78.apk",
-  "md5": "ba276a1c7842687b6149e4ea7c995f38",
-  "size": 45828512,
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.79.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.79.apk",
+  "md5": "1aa13e3599b1b2b58792fab87b9933c4",
+  "size": 45828502,
   "publishedAt": "2026-12-30",
-  "versionCode": 203,
-  "versionName": "1.7.78",
+  "versionCode": 204,
+  "versionName": "1.7.79",
   "force": false,
-  "changelog": "店铺设置必填项加红色星标",
+  "changelog": "重要：本版更换了应用签名，请先卸载旧版再安装新版；登录后数据都在云端，不受影响",
   "notes": [
-    "店铺设置必填项加红色星标"
+    "重要：本版更换了应用签名，请先卸载旧版再安装新版；登录后数据都在云端，不受影响",
+    "安装前自动校验安装包指纹与签名，下载被篡改会拒绝安装"
   ]
 }
