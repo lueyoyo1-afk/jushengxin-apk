@@ -1,15 +1,14 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.76.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.76.apk",
-  "md5": "463915e259f47d2f65b6a66f4a5671d3",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.77.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.77.apk",
+  "md5": "96236ac0ee3076cfc457053d9738eb48",
   "size": 45828512,
-  "publishedAt": "2026-12-29",
-  "versionCode": 201,
-  "versionName": "1.7.76",
+  "publishedAt": "2026-12-30",
+  "versionCode": 202,
+  "versionName": "1.7.77",
   "force": false,
-  "changelog": "求购大厅空态去掉三步说明卡，只留一句提示和发布按钮",
+  "changelog": "修复订单详情「查看物流」按钮高度与文字居中",
   "notes": [
-    "求购大厅空态去掉三步说明卡，只留一句提示和发布按钮",
-    "修复「发布求购」等胶囊按钮文字偏下：去掉按钮内层多余的点击热区包装"
+    "修复订单详情「查看物流」按钮高度与文字居中"
   ]
 }
