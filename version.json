@@ -1,18 +1,16 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.81.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.81.apk",
-  "md5": "5db680b604452d4e0af892af628f7a8d",
-  "size": 67375168,
-  "publishedAt": "2026-12-30",
-  "versionCode": 206,
-  "versionName": "1.7.81",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.82.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.82.apk",
+  "md5": "7978c201ebfd6affe54c84b96a213f32",
+  "size": 67391552,
+  "publishedAt": "2026-12-31",
+  "versionCode": 207,
+  "versionName": "1.7.82",
   "force": false,
-  "changelog": "实名认证页全新改版：证件类型分段选择、验证码内联、承诺卡重排",
+  "changelog": "更换店铺标识失败后可原地重试，更新后工作台/店铺/预览页立即显示新标识",
   "notes": [
-    "实名认证页全新改版：证件类型分段选择、验证码内联、承诺卡重排",
-    "证件照上传后自动识别姓名 / 证件号 / 有效期，证件过期当场提醒",
-    "审核中页面自动刷新，支持撤回申请；被驳回可直接复用上次照片重新提交",
-    "审核通过后不再留存证件照原件；无照片模式文案同步收口",
-    "修复实名页二次进入显示旧表单、照片重传后红字不消失等问题"
+    "更换店铺标识失败后可原地重试，更新后工作台/店铺/预览页立即显示新标识",
+    "新店起步未完成时求购大厅上架入口同步锁定并提示",
+    "店铺预览页底部改为纯文本「该页面为预览内容」"
   ]
 }
