@@ -1,15 +1,15 @@
 {
-  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.83.apk",
-  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.83.apk",
-  "md5": "4226b014690a7a3a2a7d69a6e84a1476",
+  "url": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.84.apk",
+  "apkUrl": "https://lueyoyo1-afk.github.io/jushengxin-apk/jushengxin-v1.7.84.apk",
+  "md5": "805bc22f12760706505134a89f9440d3",
   "size": 67391552,
   "publishedAt": "2026-12-31",
-  "versionCode": 208,
-  "versionName": "1.7.83",
+  "versionCode": 209,
+  "versionName": "1.7.84",
   "force": false,
-  "changelog": "修复工作台店铺资料解析失败（responseRate 串被当数字），更换店铺标识后工作台头部即时显示新标识",
+  "changelog": "我的收藏切换常购清单 / 浏览足迹 / 消息收藏 / 关注的店铺时，分档按钮不再回缩、右侧数量不再闪烁",
   "notes": [
-    "修复工作台店铺资料解析失败（responseRate 串被当数字），更换店铺标识后工作台头部即时显示新标识",
-    "店铺预览页底部改为纯文本「该页面为预览内容」；新店起步未完成时求购详情上架入口灰锁并提示"
+    "我的收藏切换常购清单 / 浏览足迹 / 消息收藏 / 关注的店铺时，分档按钮不再回缩、右侧数量不再闪烁",
+    "首页下滑超过一屏后右下角新增「回到顶部」按钮，自绘线条图标，带弹簧按压与回弹反馈"
   ]
 }
